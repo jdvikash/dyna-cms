@@ -1,0 +1,101 @@
+<footer class="bg-dark text-inverse">
+    <!-- <div class="container py-9 py-md-9"> -->
+    <div class="container pt-9 pt-md-9">
+      <div class="row gy-6 gy-lg-0">
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+          	<!-- <h4 class="text-gradient gradient-3" style="margin-bottom: 0;">Payment Accepted</h4> -->
+          	<h4  class="widget-title text-white mb-3" style="margin-bottom: 0;">Payment Accepted</h4>
+          	
+          	<hr class="my-3" style="color:white; height:2px;" />
+          	
+          	<nav class="nav social social-white mb-3">
+              <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-visa"></i></a>
+              <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-paypal"></i></a>
+              <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-amex"></i></a>
+              <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-discover"></i></a>
+              <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-mastercard"></i></a>
+            </nav>
+            
+            <img class="mb-4 w-18" src="/resources/assets/img/Startupindia_logo.png" srcset="/resources/assets/img/logo-light@2x.png 2x" alt="" />
+            <!-- <p class="mb-4">© 2021 Sandbox. <br class="d-none d-lg-block" />All rights reserved.</p> -->
+            <!-- <nav class="nav social social">
+              <a href="#"><i class="uil uil-twitter"></i></a>
+              <a href="#"><i class="uil uil-facebook-f"></i></a>
+              <a href="#"><i class="uil uil-dribbble"></i></a>
+              <a href="#"><i class="uil uil-instagram"></i></a>
+              <a href="#"><i class="uil uil-youtube"></i></a>
+            </nav> -->
+            <!-- /.social -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Start A Business</h4>
+            
+            <hr class="my-3" style="color:white; height:2px;" />
+            
+            <!-- <ul class="icon-list bullet-primary mb-0" style="font-size: 14px;"> -->
+            <ul class="icon-list mb-0" style="font-size: 14px;">
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Online Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Private Limited Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Partnership Firm Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Nidhi Firm Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">One Person Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Limited Liability Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">FSSAI Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">EPF Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Professional Tax Registration</a></span></li>
+            </ul>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        
+        <div class="col-md-4 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Other Business</h4>
+            <hr class="my-3" style="color:white; height:2px;" />
+            
+            <ul class="icon-list mb-0" style="font-size: 14px;">
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">ROC Compliance of Private Limited</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">ROC compliance of LLP</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Bookkeeping and Accounting Services</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">IEC Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">MSME Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">GST Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">GST Return</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Income Tax Return</a></span></li>
+            </ul>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        
+        <div class="col-md-12 col-lg-3">
+          <div class="widget">
+            <h4 class="widget-title text-white mb-3">Contact Us</h4>
+            <hr class="my-3" style="color:white; height:2px;" />
+            
+            <address class="pe-xl-15 pe-xxl-17">Legal Pillers<br> C-49, Near Bikaner,<br> East Krishna Nagar, Krishna Nagar,<br> Delhi, 110051</address>
+            <a href="mailto:#"><i class="uil uil-envelope-open"></i> info@legalpillers.com</a><br>
+            <a href=""><i class="uil uil-outgoing-call"></i> <span>+91 9267941961</span></a> <br>
+            <a href=""><i class="uil uil-whatsapp"></i> <span>+91 9625279785</span></a>
+          </div>
+      </div>
+      <!--/.row -->
+      <hr class="mt-10 mt-md-8 mb-5" style="height: 2px"/>
+      
+    <div class="d-md-flex align-items-center justify-content-between text-center mb-4">
+      <small class="mb-2 mb-lg-0">By continuing this page you are giving your consent that you agree with our terms and conditions, privacy policy, refund policy. Kindly note that we are an online portal which is providing access to reliable professionals rendering services. All kinds of information mentioned over the website is only for information purposes. It shall not be considered as consultation.</small>
+      <!-- /.social -->
+    </div>
+      <!-- <p class="d-flex justify-content-center">COPYRIGHT © 2022 LEGALPILLERS. ALL RIGHTS RESERVED.</p> -->
+      <p class="d-flex justify-content-center">Copyright &copy; 2022 legalpillers. All Rights Reserved.</p>
+    </div>
+    </div>
+    <!-- /.container -->
+  </footer>

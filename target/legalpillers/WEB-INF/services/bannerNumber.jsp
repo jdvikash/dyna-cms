@@ -1,0 +1,3 @@
+<!-- <p class="rotator-zoom text-primary font-weight-bold" style="font-size: 1.1rem;">Call for Free Consultation- <mark><b>9267941961</b></mark>.</p> -->
+
+<p class="rotator-zoom text-primary font-weight-bold" style="font-size: 1.1rem;">Call for Free Consultation- <mark><b><a class="nav-link" href="tel:+919625279785"  role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">8871379769</a></b></mark>.</p>

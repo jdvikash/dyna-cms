@@ -1,0 +1,26 @@
+		body {
+			font-family: Arial, Helvetica, sans-serif;
+		}
+		
+		.sidebar nav .nav-link.active {
+		    color: #3f78e0 !important;
+		    background-color: white;
+		    border-left: #110c6a;
+    		border-left-style: solid;
+    		font-weight: 600;
+    		border-left-width: 8px;
+			
+			/* box-shadow: rgba(0, 0, 0, 0.24) 0px 5px 10px; */ 		
+    		box-shadow: 4px 4px 5px rgb(198 200 167), -3px -3px 3px rgb(195 197 170);
+		}
+		
+		.unserline-custom {
+			border-radius: 5px;
+			/* width: 35%; */
+			white-space: initial;
+		}
+		
+		.uil-check-custom {
+			background-color: #ff7e00 !important;
+			color: #0089c2 !important;
+		}

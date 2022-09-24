@@ -1,0 +1,221 @@
+package com.legalpillers.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.servlet.mvc.support.RedirectAttributes;
+
+import com.legalpillers.model.ServiceOptions;
+import com.legalpillers.model.ServiceRequests;
+import com.legalpillers.model.Services;
+import com.legalpillers.pagination.Page;
+import com.legalpillers.pagination.TableRequest;
+import com.legalpillers.services.ServiceOptionsService;
+import com.legalpillers.services.ServiceRequestsService;
+import com.legalpillers.services.ServicesService;
+
+@Controller
+@RequestMapping("/serviceRequests")
+public class ServiceRequestsController {
+
+	@Autowired
+	private ServicesService servicesService;
+
+	@Autowired
+	private ServiceRequestsService serviceRequestsService;
+
+	@Autowired
+	private ServiceOptionsService serviceOptionsService;
+
+	@GetMapping(value = "/name/{name}")
+	public String getByServiceName(@PathVariable(value = "name") String name, Model m) {
+
+		String responsePage = "service/service";
+
+		try {
+			Services service = servicesService.findByName(name.toLowerCase());
+			if (service != null) {
+				List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(name.toLowerCase());
+				if (serviceOptions != null) {
+					m.addAttribute("serviceOptions", serviceOptions);
+				}
+
+				if (service.getName().equals("ca-online-services")) {
+					responsePage = "services/ca_online_services";
+				}
+				if (service.getName().equals("online-company-registration")) {
+					responsePage = "services/online-company-registration";
+				}
+				if (service.getName().equals("private-limited-company-registration")) {
+					responsePage = "services/private-limited-company-registration";
+				}
+				if (service.getName().equals("section-8-company-registration")) {
+					responsePage = "services/section-8-company-registration";
+				}
+				if (service.getName().equals("partnership-registration")) {
+					responsePage = "services/partnership-registration";
+				}
+				if (service.getName().equals("one-person-company-registration")) {
+					responsePage = "services/one-person-company-registration";
+				}
+				if (service.getName().equals("limited-liability-registration")) {
+					responsePage = "services/limited-liability-registration";
+				}
+				if (service.getName().equals("trade-license")) {
+					responsePage = "services/trade-license";
+				}
+				if (service.getName().equals("drug-licence")) {
+					responsePage = "services/drug-licence";
+				}
+				if (service.getName().equals("trademark-registration")) {
+					responsePage = "services/trademark-registration";
+				}
+				if (service.getName().equals("employees-provident-fund")) {
+					responsePage = "services/employees-provident-fund";
+				}
+				if (service.getName().equals("fssai-license-registration")) {
+					responsePage = "services/fssai-license-registration";
+				}
+				if (service.getName().equals("gst-registration")) {
+					responsePage = "services/gst-registration";
+				}
+				if (service.getName().equals("gst-returns")) {
+					responsePage = "services/gst-returns";
+				}
+				if (service.getName().equals("import-export-code")) {
+					responsePage = "services/import-export-code";
+				}
+				if (service.getName().equals("msme-registration-online")) {
+					responsePage = "services/msme-registration-online";
+				}
+				if (service.getName().equals("bookkeeping-and-accounting-services")) {
+					responsePage = "services/bookkeeping-and-accounting-services";
+				}
+				if (service.getName().equals("professional-tax-registration")) {
+					responsePage = "services/professional-tax-registration";
+				}
+				if (service.getName().equals("fcra-registration")) {
+					responsePage = "services/fcra-registration";
+				}
+				if (service.getName().equals("niti-aayog-registration-ngo-darpan-registration")) {
+					responsePage = "services/niti-aayog-registration-ngo-darpan-registration";
+				}
+				if (service.getName().equals("csr-1-registration")) {
+					responsePage = "services/csr-1-registration";
+				}
+				if (service.getName().equals("roc-compliance-of-llp")) {
+					responsePage = "services/roc-compliance-of-llp";
+				}
+				if (service.getName().equals("income-tax-return")) {
+					responsePage = "services/income-tax-return";
+				}
+				if (service.getName().equals("nbfc-registration")) {
+					responsePage = "services/nbfc-registration";
+				}
+				if (service.getName().equals("online-iso-certification")) {
+					responsePage = "services/online-iso-certification";
+				}
+				if (service.getName().equals("80g-and-12a-registration")) {
+					responsePage = "services/80g-and-12a-registration";
+				}
+				if (service.getName().equals("roc-compliances-of-pvt-ltd-opc")) {
+					responsePage = "services/roc-compliances-of-pvt-ltd-opc";
+				}
+				if (service.getName().equals("xbrl-filing-online")) {
+					responsePage = "services/xbrl-filing-online";
+				}
+				if (service.getName().equals("dir-3-kyc")) {
+					responsePage = "services/dir-3-kyc";
+				}
+				if (service.getName().equals("audit-services")) {
+					responsePage = "services/audit-services";
+				}
+
+				if (responsePage.equalsIgnoreCase("service/service")) {
+					responsePage = "services/" + name;
+				}
+			}
+			m.addAttribute("service", service);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		return responsePage;
+	}
+
+	@PostMapping(value = "/getAllPagination")
+	public ResponseEntity<Page<ServiceRequests>> getAllMessageBodys(@RequestBody TableRequest pagingRequest) {
+		try {
+			Page<ServiceRequests> resposne = serviceRequestsService.getAllServicesPagination(pagingRequest);
+			return ResponseEntity.ok(resposne);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		return ResponseEntity.ok(null);
+	}
+
+	@GetMapping(value = "/add")
+	public String add() {
+		return "admin/serviceAdd";
+	}
+
+	@PostMapping("/save")
+	public String save(ServiceOptions request, Model m) {
+		try {
+
+			Services savedService = servicesService.save(request);
+			if (savedService != null) {
+				m.addAttribute("message", "Saved Successfully!");
+				return "admin/services";
+			}
+
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		m.addAttribute("message", "Save Failed!");
+		return "admin/serviceAdd";
+	}
+
+	@GetMapping(value = "/edit/{id}")
+	public String editById(@PathVariable(value = "id") Long id, Model m) {
+
+		try {
+			Services service = servicesService.findById(id);
+			if (service != null) {
+				m.addAttribute("service", service);
+			}
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		return "admin/serviceOptions";
+	}
+
+	@PostMapping("/submitServiceRequest")
+	public String save(ServiceRequests request, Model m,
+			final RedirectAttributes redirectAttributes) {
+
+		try {
+			ServiceRequests savedRequest = serviceRequestsService.save(request);
+			if (savedRequest != null) {
+				redirectAttributes.addFlashAttribute("message", "Saved Successfully!");
+				return "services/service-request-success";
+			}
+
+		} catch (Exception e) {
+			e.printStackTrace();
+			m.addAttribute("message", "Save Failed!");
+		}
+
+		return "admin/serviceOptions";
+	}
+}
