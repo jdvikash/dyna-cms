@@ -8,20 +8,20 @@
                   					<div class="row gx-4">
                     					<div class="col-md-12">
                       						<div class="form-floating mb-4">
-					                        	<input id="name" type="text" name="name" class="form-control" placeholder="Jane" required>
+					                        	<input id="name" type="text" name="name" class="form-control" placeholder="Jane Doe" required>
 						                        <label for="form_name">Your Name *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
-						                        <div class="invalid-feedback"> Please enter your name. </div>
+						                        <div class="invalid-feedback"> Please enter valid name. </div>
                       						</div>
 					                    </div>
 					                    <!-- /column -->
 					                    
 					                    <div class="col-md-12">
                       						<div class="form-floating mb-4">
-						                        <input id="mobile" type="text" name="mobile" class="form-control" placeholder="Doe" required>
+						                        <input type="tel" id="mobile" name="mobile" class="form-control" placeholder="Mobile Number" required pattern="[0-9]{10}" >
 						                        <label for="form_mobile">Mobile Number *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
-						                        <div class="invalid-feedback"> Please enter your mobile number. </div>
+						                        <div class="invalid-feedback" id="mobileError"> Please enter valid mobile number. </div>
 						                    </div>
 						                </div>
 						                <!-- /column -->

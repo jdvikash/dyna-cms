@@ -691,13 +691,10 @@
                 // To reset the appearance of the form (for instance, in the case of dynamic form submissions using AJAX), remove the .was-validated class from the <form> again after submission. (boostrap doc)
                 form.classList.remove("was-validated");
                 
-                console.log('hi' + window.location.href);
-                
                 $( "#url" ).val(window.location.href);
                 
                 $.getJSON("https://api.ipify.org?format=json", function(data) {
 			        // Setting text of element P with id gfg
-			        console.log('hello' + data.ip);
 			         $( "#userIp" ).val(data.ip);
 			    });
 			    
