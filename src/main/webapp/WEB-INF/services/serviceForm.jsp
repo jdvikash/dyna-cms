@@ -1,8 +1,9 @@
-							<form class="contact-form needs-validation" method="post" action="/services/submitServiceRequest" novalidate>
+							<form class="contact-form needs-validation" method="post" name="google-sheet" action="/services/submitServiceRequest" novalidate>
 								<input type="hidden" name="service.id" value="${service.id }" />
 								<input type="hidden" name="service.name" value="${service.name }" />
 								<input type="hidden" name="url" id="url" />
 								<input type="hidden" name="userIp" id="userIp" />
+								<input type="hidden" name="date" id="cdate" />
 								
                   				<div class="messages"></div>
                   					<div class="row gx-4">
@@ -61,3 +62,30 @@
 						            <!-- /.row -->
 						        </form>
 						        <!-- /form -->
+								<script type="text/javascript">
+							        n =  new Date();
+									y = n.getFullYear();
+									m = n.getMonth() + 1;
+									d = n.getDate();
+									document.getElementById("cdate").value = d + "/" + m + "/" + y;	
+							</script>
+							
+								<script type="text/javascript">
+
+	
+								const scriptURL = 'https://script.google.com/macros/s/AKfycbw7jZWOpYF1VTTGiO44TP9u6BemSUD5z0iZ-jCnrosmx7rYMhOh7GE-M-GnCgIoERchGQ/exec'
+								const form = document.forms['google-sheet']
+
+								form.addEventListener('submit', e => {
+
+										e.preventDefault()
+										fetch(scriptURL, { method: 'POST', body: new FormData(form)}).then(response => true)
+										.catch(error => console.error('Error!', error.message))
+
+
+								});
+
+
+
+
+								</script>
