@@ -4,7 +4,7 @@
 	<nav class="navbar navbar-expand-lg center-nav transparent navbar-light caret-none">
     	<div class="container flex-lg-row flex-nowrap align-items-center mb-1 mt-1">
         	<div class="navbar-brand w-100">
-            	<a href="${pageContext.servletContext.contextPath}">
+            	<a href="https://www.legalpillers.com">
               		<img src="/resources/assets/img/logo-1.png" srcset="/resources/assets/img/logo-1.png 2x" alt="" class="w-17"/>
             	</a>
           	</div>
