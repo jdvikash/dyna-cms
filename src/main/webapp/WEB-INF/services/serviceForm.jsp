@@ -69,7 +69,10 @@
 									d = n.getDate();
 									document.getElementById("cdate").value = d + "/" + m + "/" + y;	
 							</script>
-							
+							<script type="text/javascript">
+
+									document.getElementById("url").value = window.location.href;	
+							</script>
 								<script type="text/javascript">
 
 	
