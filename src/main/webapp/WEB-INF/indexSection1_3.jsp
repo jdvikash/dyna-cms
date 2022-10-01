@@ -25,10 +25,10 @@
                     <blockquote class="icon mb-0">
                       <p>We are from Hyderabad, Telangana State. We have taken Services of "Legal Pillers" for New Private Ltd Company Registration. We are extremely satisfied and delighted with their services. They are sincere, experienced and committed. Unquestionable Integrity. Our Interaction was with Ms.Sneha, Mr.Rohit and Ms.Jyostna, excellent team and keeps their word.</p>
                       <div class="blockquote-details">
-                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/te1.jpg" srcset="./resources/assets/img/avatars/te1@2x.jpg 2x" alt="" />
+                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/2_t.jpeg" srcset="./resources/assets/img/avatars/te1@2x.jpg 2x" alt="" />
                         <div class="info">
                           <h5 class="mb-1">By Suresh Abraham</h5>
-                          <p class="mb-0">Financial Analyst</p>
+                          <p class="mb-0">LOGOS EXPORT AND TRADING (P) LTD.</p>
                         </div>
                       </div>
                     </blockquote>
@@ -40,7 +40,7 @@
               <!-- /.item-inner -->
             </div>
             <!-- /.item -->
-            <div class="item">
+            <!-- <div class="item">
               <div class="item-inner">
                 <div class="card">
                   <div class="card-body">
@@ -55,14 +55,14 @@
                       </div>
                     </blockquote>
                   </div>
-                  <!--/.card-body -->
+                  
                 </div>
-                <!-- /.card -->
+               
               </div>
-              <!-- /.item-inner -->
-            </div>
+             
+            </div> -->
             <!-- /.item -->
-            <div class="item">
+           <!--  <div class="item">
               <div class="item-inner">
                 <div class="card">
                   <div class="card-body">
@@ -77,12 +77,9 @@
                       </div>
                     </blockquote>
                   </div>
-                  <!--/.card-body -->
                 </div>
-                <!-- /.card -->
               </div>
-              <!-- /.item-inner -->
-            </div>
+            </div> -->
             <!-- /.item -->
             <div class="item">
               <div class="item-inner">
@@ -91,19 +88,17 @@
                     <blockquote class="icon mb-0">
                       <p>Team Legal Pillers, I am writing to thank you for the quality of service provided by your company. I am sincerely appreciating your efficient, gracious customer service on registering my company. Specially I would like to Thank Ritika who always connected with me and explained in detail while registering company. I would refer my friends to legal Pillers to take best service in low cost.</p>
                       <div class="blockquote-details">
-                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/te4.jpg" srcset="/resources/assets/img/avatars/te4@2x.jpg 2x" alt="" />
+                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/1_t.jpeg" srcset="/resources/assets/img/avatars/te4@2x.jpg 2x" alt="" />
                         <div class="info">
                           <h5 class="mb-1">By Aftab Ahmed Mulla</h5>
-                          <p class="mb-0">Financial Analyst</p>
+                          <p class="mb-0">Czarlike Global Trade Source (OPC) P. Ltd</p>
                         </div>
                       </div>
                     </blockquote>
                   </div>
-                  <!--/.card-body -->
+              
                 </div>
-                <!-- /.card -->
               </div>
-              <!-- /.item-inner -->
             </div>
             <!-- /.item -->
             <div class="item">
@@ -113,10 +108,10 @@
                     <blockquote class="icon mb-0">
                       <p>It is really one of the best team, which give lot of respect in dealings and help us at every moment. Thank you legal pillers for helping us at every small steps.</p>
                       <div class="blockquote-details">
-                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/te5.jpg" srcset="/resources/assets/img/avatars/te5@2x.jpg 2x" alt="" />
+                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/3_t.jpeg" srcset="/resources/assets/img/avatars/te5@2x.jpg 2x" alt="" />
                         <div class="info">
                           <h5 class="mb-1">By Deepak Kabra</h5>
-                          <p class="mb-0">Investment Planner</p>
+                          <p class="mb-0">Evolve Sang Foundation</p>
                         </div>
                       </div>
                     </blockquote>
