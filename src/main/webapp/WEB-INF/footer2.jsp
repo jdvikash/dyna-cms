@@ -40,15 +40,15 @@
             
             <!-- <ul class="icon-list bullet-primary mb-0" style="font-size: 14px;"> -->
             <ul class="icon-list mb-0" style="font-size: 14px;">
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Online Company Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Private Limited Company Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Partnership Firm Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Nidhi Firm Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">One Person Company Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Limited Liability Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">FSSAI Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">EPF Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Professional Tax Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/online-company-registration/">Online Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/private-limited-company-registration/">Private Limited Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/partnership-registration/">Partnership Firm Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/nidhi-company-registration/">Nidhi Firm Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/one-person-company-registration/">One Person Company Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/limited-liability-registration/">Limited Liability Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/fssai-license-registration/">FSSAI Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/epf-registration/">EPF Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/professional-tax-registration/">Professional Tax Registration</a></span></li>
             </ul>
           </div>
           <!-- /.widget -->
@@ -61,14 +61,14 @@
             <hr class="my-3" style="color:white; height:2px;" />
             
             <ul class="icon-list mb-0" style="font-size: 14px;">
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">ROC Compliance of Private Limited</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">ROC compliance of LLP</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Bookkeeping and Accounting Services</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">IEC Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">MSME Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">GST Registration</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">GST Return</a></span></li>
-              <li><span><i class="uil uil-angle-right"></i></span><span><a href="#">Income Tax Return</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/roc-compliance-of-llp/">ROC Compliance of Private Limited</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/roc-compliance-of-llp/">ROC compliance of LLP</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/bookkeeping-and-accounting-services/">Bookkeeping and Accounting Services</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/import-export-code/">IEC Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/msme-registration-online/">MSME Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/gst-registration/">GST Registration</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/gst-returns/">GST Return</a></span></li>
+              <li><span><i class="uil uil-angle-right"></i></span><span><a href="/services/income-tax-return/">Income Tax Return</a></span></li>
             </ul>
           </div>
           <!-- /.widget -->
@@ -97,8 +97,8 @@
       <p class="d-flex justify-content-center">Copyright &copy; 2022 legalpillers. All Rights Reserved.</p>
     </div>
     </div>
-    
-        <!--Start of Tawk.to Script-->
+
+    <!--Start of Tawk.to Script-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
