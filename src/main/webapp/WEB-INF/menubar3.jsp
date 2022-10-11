@@ -164,7 +164,7 @@
 						</ul>
 					</li>
               
-            		<li class="nav-item"><a class="nav-link" href="#!">Legal Help</a></li>
+            		<li class="nav-item"><a class="nav-link" href="">Legal Help</a></li>
 	            	 
 			    	<li class="nav-item"><a class="nav-link" target="_blank" href="http://blog.legalpillers.com/">Blog</a></li>
 			            	 
@@ -184,10 +184,10 @@
                   <a href="#"><i class="uil uil-facebook-f"></i></a>
                   <a href="#"><i class="uil uil-dribbble"></i></a>
                   <a href="#"><i class="uil uil-instagram"></i></a> -->
-                  <a class="nav-link" href="tel:+919625279785"  role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                  <a class="nav-link" href="tel:+918595619809"  role="button">
 		              	<i class="uil uil-outgoing-call" style="font-size: 45px; color: #0089c2;"></i>
 					</a>
-					<a class="nav-link" target="_blank" href="https://api.whatsapp.com/send?phone=9625279785" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<a class="nav-link" target="_blank" href="https://api.whatsapp.com/send?phone=918595619809" role="button">
 		              	<i class="uil uil-whatsapp" style="font-size: 45px; color:#25D366;"></i>
 					</a>
                 </nav>
@@ -206,3 +206,8 @@
       <!-- /.navbar -->
     </header>
     <!-- /header -->
+
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
