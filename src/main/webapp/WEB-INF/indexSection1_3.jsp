@@ -10,7 +10,7 @@
       <div class="col-xl-4">
         <h3 class="h2 mt-10 mb-3">Happy Us</h3>
         <p class="lead fs-lg mb-6">Customer satisfaction is our major goal. See what our clients are saying about our services.</p>
-        <a href="#" class="btn btn-primary rounded-pill">All Testimonials</a>
+        <a href="https://g.page/r/CacbrQRsdNxzEAg/review " class="btn btn-primary rounded-pill">All Testimonials</a>
       </div>
       <!-- /column -->
       <div class="col-xl-8">
@@ -80,6 +80,30 @@
                 </div>
               </div>
             </div> -->
+            
+            <div class="item">
+              <div class="item-inner">
+                <div class="card">
+                  <div class="card-body">
+                    <blockquote class="icon mb-0">
+                      <p>Very corporative and guides you in a proper way. This was my first time doing online legal services and out of all fear I had it turned out a boon for me. Hope you people keep the services same in future to. For a new startup u can believe them. Thank you once again </p>
+                      <div class="blockquote-details">
+                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/" srcset="/resources/assets/img/avatars/" alt="" />
+                        <div class="info">
+                          <h5 class="mb-1">By Munna Prasad Gupta</h5>
+                          <p class="mb-0">Epicenter Innovations (P) Limited</p>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+              
+                </div>
+              </div>
+            </div>
+            <!-- /.item -->
+
+
+
             <!-- /.item -->
             <div class="item">
               <div class="item-inner">
@@ -92,6 +116,28 @@
                         <div class="info">
                           <h5 class="mb-1">By Aftab Ahmed Mulla</h5>
                           <p class="mb-0">Czarlike Global Trade Source (OPC) P. Ltd</p>
+                        </div>
+                      </div>
+                    </blockquote>
+                  </div>
+              
+                </div>
+              </div>
+            </div>
+
+              <!-- /.item -->
+            <div class="item">
+              <div class="item-inner">
+                <div class="card">
+                  <div class="card-body">
+                    <blockquote class="icon mb-0">
+                      <p>Good work, I am happy with services - Legal Pillers for providing best services for 12A80G in economical prices and in a good speed way. The co-ordination between various team members is also remarkable. Even they all continuously follow up with calls and messages regarding the processes. Also one more good point is all the services are under one umbrella. Special thanks to Shweta, Kalpana,  Priya & all the backend team member for execution.
+</p>
+                      <div class="blockquote-details">
+                        <img class="rounded-circle w-12" src="/resources/assets/img/avatars/" srcset="/resources/assets/img/avatars/" alt="" />
+                        <div class="info">
+                          <h5 class="mb-1">By Vinay Dave</h5>
+                          <p class="mb-0">Empower Charitable Trust</p>
                         </div>
                       </div>
                     </blockquote>
@@ -128,12 +174,12 @@
                 <div class="card">
                   <div class="card-body">
                     <blockquote class="icon mb-0">
-                      <p>"Donec id elit non mi porta gravida at eget metus. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Maecenas sed diam eget risus varius blandit sit amet non magna."</p>
+                      <p>"Startup entrepreneurs can definitely prefer & rely on the services of Legal Pillars for Incorporation of LLP/Companies. Good service by Ms. Sneha Kapoor."</p>
                       <div class="blockquote-details">
                         <img class="rounded-circle w-12" src="/resources/assets/img/avatars/te6.jpg" srcset="/resources/assets/img/avatars/te6@2x.jpg 2x" alt="" />
                         <div class="info">
-                          <h5 class="mb-1">Laura Widerski</h5>
-                          <p class="mb-0">Sales Specialist</p>
+                          <h5 class="mb-1">Adi Swarup Patnaik</h5>
+                          <p class="mb-0">Amaravati Finsuraksha Nidhi Limited</p>
                         </div>
                       </div>
                     </blockquote>
