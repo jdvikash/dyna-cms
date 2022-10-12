@@ -168,9 +168,9 @@
 	            	 
 			    	<li class="nav-item"><a class="nav-link" target="_blank" href="http://blog.legalpillers.com/">Blog</a></li>
 			            	 
-			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/aboutus">About Us</a></li>
+			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/about-us">About Us</a></li>
 			            	
-			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/contactus">Contact Us</a></li>
+			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/contact-us">Contact Us</a></li>
             	</ul>
             	<!-- /.navbar-nav -->
 			</div>

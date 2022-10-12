@@ -43,15 +43,13 @@ public class AppController {
 		return "admin/iframeContent2";
 	}
 
-	@GetMapping("/aboutus")
-	public String viewAboutUs(Model model) {
-		// model.addAttribute("books", bookService.getBooks());
+	@GetMapping("/about-us")
+	public String viewAboutUs() {
 		return "aboutus";
 	}
 
-	@GetMapping("/contactus")
-	public String viewContactUs(Model model) {
-		// model.addAttribute("books", bookService.getBooks());
+	@GetMapping("/contact-us")
+	public String viewContactUs() {
 		return "contactus";
 	}
 }
