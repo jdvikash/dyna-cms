@@ -8,7 +8,7 @@
           </div>
           <!-- /column -->
           <div class="col-lg-6">
-            <form class="contact-form needs-validation" method="post" action="./assets/php/contact.php" novalidate>
+            <form class="contact-form needs-validation" method="post" action="/services/homePageQuery" novalidate modelAttribute="homePageQuery">
               <div class="messages"></div>
               <div class="row gx-4">
                 <div class="col-md-6">
