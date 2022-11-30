@@ -162,5 +162,15 @@ public class AdminController {
 		// model.addAttribute("books", bookService.getBooks());
 		return "admin/serviceRequests";
 	}
+	
+	@GetMapping("/homePageQueries")
+	public String homePageMessages() {
+		return "admin/homePageMessages";
+	}
+	
+	@GetMapping("/contactUsQueries")
+	public String contactUsMessages() {
+		return "admin/contactUsMessages";
+	}
 
 }

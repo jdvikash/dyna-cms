@@ -1,23 +1,32 @@
 package com.legalpillers.controller;
 
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
+import com.legalpillers.model.ContactUsPageQuery;
+import com.legalpillers.model.HomePageQuery;
 import com.legalpillers.model.ServiceOptions;
 import com.legalpillers.model.ServiceRequests;
 import com.legalpillers.model.Services;
 import com.legalpillers.pagination.Page;
 import com.legalpillers.pagination.TableRequest;
+import com.legalpillers.services.ContactUsPageQueryService;
+import com.legalpillers.services.HomePageQueryService;
 import com.legalpillers.services.ServiceOptionsService;
 import com.legalpillers.services.ServiceRequestsService;
 import com.legalpillers.services.ServicesService;
@@ -25,6 +34,14 @@ import com.legalpillers.services.ServicesService;
 @Controller
 @RequestMapping("/services")
 public class ServicesController {
+	
+	final Logger logger = LoggerFactory.getLogger(ServicesController.class);
+	
+	@Autowired
+	HomePageQueryService homePageQueryService;
+	
+	@Autowired
+	ContactUsPageQueryService contactUsPageQueryService;
 
 	@Autowired
 	private ServicesService servicesService;
@@ -161,7 +178,33 @@ public class ServicesController {
 		}
 		return ResponseEntity.ok(null);
 	}
+	
+	@PostMapping(value = "/getAllContactUsMessages")
+	public ResponseEntity<Page<ContactUsPageQuery>> getAllContactUsMessages(@RequestBody TableRequest pagingRequest) {
+		logger.info("getAllContactUsMessages ...");
+		try {
+			Page<ContactUsPageQuery> resposne = contactUsPageQueryService.getAllServicesPagination(pagingRequest);
+			return ResponseEntity.ok(resposne);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		return ResponseEntity.ok(null);
+	}
 
+
+	@PostMapping(value = "/getAllhomeMessages")
+	public ResponseEntity<Page<HomePageQuery>> getAllHomePageMessageBodys(@RequestBody TableRequest pagingRequest) {
+		logger.info("getAllhomeMessages ...");
+		try {
+			Page<HomePageQuery> resposne = homePageQueryService.getAllServicesPagination(pagingRequest);
+			return ResponseEntity.ok(resposne);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		return ResponseEntity.ok(null);
+	}
+
+	
 	@GetMapping(value = "/add")
 	public String add() {
 		return "admin/serviceAdd";
@@ -223,4 +266,69 @@ public class ServicesController {
 
 		return "services/service-request-failed";
 	}
+	
+	@PostMapping("/homePageQuery")
+	public String saveHomePageQuery(@ModelAttribute("homePageQuery") HomePageQuery homePageQuery,
+			Model m, final RedirectAttributes redirectAttributes) {
+
+		logger.info("saveHomePageQuery homePageQuery name "+homePageQuery.getName());
+		try {
+			if (homePageQuery.getName() != null && !homePageQuery.getName().isBlank() 
+					&& homePageQuery.getEmail() != null && !homePageQuery.getEmail().isBlank() 
+					&& homePageQuery.getMessage() != null && !homePageQuery.getMessage().isBlank()) {
+				
+				DateTimeFormatter dtf = DateTimeFormatter.ofPattern("dd MMM yyyy HH:mm:ss");
+				LocalDateTime now = LocalDateTime.now();
+				homePageQuery.setCreatedOn(dtf.format(now));
+				HomePageQuery _homePageQuery = homePageQueryService.save(homePageQuery);
+				
+				if (_homePageQuery != null) {
+					redirectAttributes.addFlashAttribute("message", "Message Saved Successfully!");
+					return "services/service-request-success";
+				}
+			} else {
+				m.addAttribute("message", "Please Provide All Details!");
+			}
+
+		} catch (Exception e) {
+			e.printStackTrace();
+			m.addAttribute("message", "Save Failed, Please Try Again!");
+		}
+
+		return "services/service-request-failed";
+	}
+	
+	@PostMapping("/contactUsPageQuery")
+	public String saveContactUsPageQuery(@ModelAttribute("contactUsPageQuery") ContactUsPageQuery contactUsPageQuery,
+			Model m, final RedirectAttributes redirectAttributes) {
+
+		logger.info("saveContactUsPageQuery contactUsPageQuery "+contactUsPageQuery.toString());
+		try {
+			if (contactUsPageQuery.getFirstName() != null && !contactUsPageQuery.getFirstName().isBlank() 
+					&& contactUsPageQuery.getLastName() != null && !contactUsPageQuery.getLastName().isBlank() 
+					&& contactUsPageQuery.getEmail() != null && !contactUsPageQuery.getEmail().isBlank()
+					&& contactUsPageQuery.getDepartment() != null && !contactUsPageQuery.getDepartment().isBlank()
+					&& contactUsPageQuery.getMessage() != null && !contactUsPageQuery.getMessage().isBlank()) {
+				
+				DateTimeFormatter dtf = DateTimeFormatter.ofPattern("dd MMM yyyy HH:mm:ss");
+				LocalDateTime now = LocalDateTime.now();
+				contactUsPageQuery.setCreatedOn(dtf.format(now));
+				ContactUsPageQuery _homePageQuery = contactUsPageQueryService.save(contactUsPageQuery);
+				
+				if (_homePageQuery != null) {
+					redirectAttributes.addFlashAttribute("message", "Message Saved Successfully!");
+					return "services/service-request-success";
+				}
+			} else {
+				m.addAttribute("message", "Please Provide All Details!");
+			}
+
+		} catch (Exception e) {
+			e.printStackTrace();
+			m.addAttribute("message", "Save Failed, Please Try Again!");
+		}
+
+		return "services/service-request-failed";
+	}
+
 }

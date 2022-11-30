@@ -18,6 +18,14 @@
                         <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="/admin/serviceRequests" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span
                                     class="hide-menu">Service Requests</span></a></li>
+                        
+                        <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                                href="/admin/homePageQueries" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span
+                                    class="hide-menu">General Queries</span></a></li>   
+                        <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                                href="/admin/contactUsQueries" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span
+                                    class="hide-menu">Contact Us Queries</span></a></li>
+                                                         
                         <!-- <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="grid.html" aria-expanded="false"><i class="mdi mdi-blur-linear"></i><span
                                     class="hide-menu">Full Width</span></a></li>
