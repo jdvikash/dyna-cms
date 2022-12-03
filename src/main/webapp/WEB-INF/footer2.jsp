@@ -17,7 +17,7 @@
               <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-mastercard"></i></a>
             </nav>
             
-            <img class="mb-4 w-18" src="/resources/assets/img/Startupindia_logo.png" srcset="/resources/assets/img/logo-light@2x.png 2x" alt="" />
+            <img class="mb-4 w-18" src="/resources/assets/img/Startupindia_logo.png" srcset="/resources/assets/img/Startupindia_logo.png 2x" alt="" />
             <!-- <p class="mb-4">© 2021 Sandbox. <br class="d-none d-lg-block" />All rights reserved.</p> -->
             <!-- <nav class="nav social social">
               <a href="#"><i class="uil uil-twitter"></i></a>
