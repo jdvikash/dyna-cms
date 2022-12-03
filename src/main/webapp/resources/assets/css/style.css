@@ -35639,8 +35639,8 @@ header {
 
 @media (max-width: 991.98px) {
   .navbar .navbar-brand {
-    padding-top: 1.2rem;
-    padding-bottom: 1.2rem;
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
   }
 }
 
@@ -45178,4 +45178,17 @@ footer.bg-dark.angled.upper-start:before {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+@media screen and (min-width:320px) and (max-width:767px) {
+
+.adv_choose {
+display:block;
+text-align:center;
+
+}
+.work_processhome {
+ width:100%;	
+}
+
 }
