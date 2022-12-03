@@ -2,7 +2,7 @@
   <div class="container py-14 py-md-16">
     <div class="row gx-lg-8 mb-10 gy-5">
       <div class="col-lg-12 text-center">
-        <h3 class="display-5 mb-0">Trusted by over 300+ clients</h3>
+        <h3 class="display-5 mb-0">Trusted by over 20000+ clients</h3>
         <!-- <p>We bring solutions to make life easier for our customers.</p> -->
         <h2 class="mb-3">We bring solutions to make life easier for our customers.</h2>
       </div>
