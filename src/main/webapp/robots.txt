@@ -1,0 +1,3 @@
+User-Agent: *
+
+sitemap: https://www.legalpillers.com/sitemap.xml
