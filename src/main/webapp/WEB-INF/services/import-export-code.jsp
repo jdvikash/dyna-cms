@@ -934,23 +934,24 @@
 		    </div>
 		    <!-- /.container -->
 		    
+		    <!-- / Blog section  -->
 		<jsp:include page="../serviceSection4.jsp" />
 		
 		<jsp:include page="serviceSection5.jsp" />
     
-  </div>
-  <!-- /.content-wrapper -->
+  	</div>
+  	<!-- /.content-wrapper -->
   
 	<jsp:include page="../footer2.jsp" />
 	<!-- /footer -->
   
-  <div class="progress-wrap">
-    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
-      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
-    </svg>
-  </div>
+  	<div class="progress-wrap">
+    	<svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      		<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    	</svg>
+  	</div>
   
 	<jsp:include page="footerJs.jsp" />
-</body>
+	</body>
 
 </html>

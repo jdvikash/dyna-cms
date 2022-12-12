@@ -1,6 +1,6 @@
-<section class="wrapper bg-gray">
+<!-- <section class="wrapper bg-gray">
 		      <div class="container py-14 pt-md-0 pb-md-16">
-		        <!-- /.row -->
+		        /.row
 		        <div class="position-relative">
 		          <div class="shape bg-dot primary rellax w-17 h-20" data-rellax-speed="1" style="top: 0; left: -1.7rem;"></div>
 		          <div class="carousel owl-carousel gap-small blog grid-view" data-margin="0" data-dots="true" data-autoplay="false" data-autoplay-timeout="5000" data-responsive='{"0":{"items": "1"}, "768":{"items": "2"}, "992":{"items": "2"}, "1200":{"items": "3"}}'>
@@ -17,29 +17,29 @@
 		                      <div class="post-header">
 		                        <h2 class="post-title h3 mt-1 mb-3"><a class="link-dark" href="./blog-post.html">Ligula tristique quis risus</a></h2>
 		                      </div>
-		                      <!-- /.post-header -->
+		                      /.post-header
 		                      <div class="post-content">
 		                        <p>Mauris convallis non ligula non interdum. Gravida vulputate convallis tempus vestibulum cras imperdiet nun eu dolor.</p>
 		                      </div>
-		                      <!-- /.post-content -->
+		                      /.post-content
 		                    </div>
-		                    <!--/.card-body -->
+		                    /.card-body
 		                    <div class="card-footer">
 		                      <ul class="post-meta d-flex mb-0">
 		                        <li class="post-date"><i class="uil uil-calendar-alt"></i><span>14 Apr 2021</span></li>
 		                        <li class="post-comments"><a href="#"><i class="uil uil-file-alt fs-15"></i>Coding</a></li>
 		                      </ul>
-		                      <!-- /.post-meta -->
+		                      /.post-meta
 		                    </div>
-		                    <!-- /.card-footer -->
+		                    /.card-footer
 		                  </div>
-		                  <!-- /.card -->
+		                  /.card
 		                </article>
-		                <!-- /article -->
+		                /article
 		              </div>
-		              <!-- /.item-inner -->
+		              /.item-inner
 		            </div>
-		            <!-- /.item -->
+		            /.item
 		            <div class="item">
 		              <div class="item-inner">
 		                <article>
@@ -53,29 +53,29 @@
 		                      <div class="post-header">
 		                        <h2 class="post-title h3 mt-1 mb-3"><a class="link-dark" href="./blog-post.html">Nullam id dolor elit id nibh</a></h2>
 		                      </div>
-		                      <!-- /.post-header -->
+		                      /.post-header
 		                      <div class="post-content">
 		                        <p>Mauris convallis non ligula non interdum. Gravida vulputate convallis tempus vestibulum cras imperdiet nun eu dolor.</p>
 		                      </div>
-		                      <!-- /.post-content -->
+		                      /.post-content
 		                    </div>
-		                    <!--/.card-body -->
+		                    /.card-body
 		                    <div class="card-footer">
 		                      <ul class="post-meta d-flex mb-0">
 		                        <li class="post-date"><i class="uil uil-calendar-alt"></i><span>29 Mar 2021</span></li>
 		                        <li class="post-comments"><a href="#"><i class="uil uil-file-alt fs-15"></i>Workspace</a></li>
 		                      </ul>
-		                      <!-- /.post-meta -->
+		                      /.post-meta
 		                    </div>
-		                    <!-- /.card-footer -->
+		                    /.card-footer
 		                  </div>
-		                  <!-- /.card -->
+		                  /.card
 		                </article>
-		                <!-- /article -->
+		                /article
 		              </div>
-		              <!-- /.item-inner -->
+		              /.item-inner
 		            </div>
-		            <!-- /.item -->
+		            /.item
 		            <div class="item">
 		              <div class="item-inner">
 		                <article>
@@ -89,29 +89,29 @@
 		                      <div class="post-header">
 		                        <h2 class="post-title h3 mt-1 mb-3"><a class="link-dark" href="./blog-post.html">Ultricies fusce porta elit</a></h2>
 		                      </div>
-		                      <!-- /.post-header -->
+		                      /.post-header
 		                      <div class="post-content">
 		                        <p>Mauris convallis non ligula non interdum. Gravida vulputate convallis tempus vestibulum cras imperdiet nun eu dolor.</p>
 		                      </div>
-		                      <!-- /.post-content -->
+		                      /.post-content
 		                    </div>
-		                    <!--/.card-body -->
+		                    /.card-body
 		                    <div class="card-footer">
 		                      <ul class="post-meta d-flex mb-0">
 		                        <li class="post-date"><i class="uil uil-calendar-alt"></i><span>26 Feb 2021</span></li>
 		                        <li class="post-comments"><a href="#"><i class="uil uil-file-alt fs-15"></i>Meeting</a></li>
 		                      </ul>
-		                      <!-- /.post-meta -->
+		                      /.post-meta
 		                    </div>
-		                    <!-- /.card-footer -->
+		                    /.card-footer
 		                  </div>
-		                  <!-- /.card -->
+		                  /.card
 		                </article>
-		                <!-- /article -->
+		                /article
 		              </div>
-		              <!-- /.item-inner -->
+		              /.item-inner
 		            </div>
-		            <!-- /.item -->
+		            /.item
 		            <div class="item">
 		              <div class="item-inner">
 		                <article>
@@ -125,34 +125,34 @@
 		                      <div class="post-header">
 		                        <h2 class="post-title h3 mt-1 mb-3"><a class="link-dark" href="./blog-post.html">Morbi leo risus porta eget</a></h2>
 		                      </div>
-		                      <!-- /.post-header -->
+		                      /.post-header
 		                      <div class="post-content">
 		                        <p>Mauris convallis non ligula non interdum. Gravida vulputate convallis tempus vestibulum cras imperdiet nun eu dolor.</p>
 		                      </div>
-		                      <!-- /.post-content -->
+		                      /.post-content
 		                    </div>
-		                    <!--/.card-body -->
+		                    /.card-body
 		                    <div class="card-footer">
 		                      <ul class="post-meta d-flex mb-0">
 		                        <li class="post-date"><i class="uil uil-calendar-alt"></i><span>7 Jan 2021</span></li>
 		                        <li class="post-comments"><a href="#"><i class="uil uil-file-alt fs-15"></i>Business Tips</a></li>
 		                      </ul>
-		                      <!-- /.post-meta -->
+		                      /.post-meta
 		                    </div>
-		                    <!-- /.card-footer -->
+		                    /.card-footer
 		                  </div>
-		                  <!-- /.card -->
+		                  /.card
 		                </article>
-		                <!-- /article -->
+		                /article
 		              </div>
-		              <!-- /.item-inner -->
+		              /.item-inner
 		            </div>
-		            <!-- /.item -->
+		            /.item
 		          </div>
-		          <!-- /.owl-carousel -->
+		          /.owl-carousel
 		        </div>
-		        <!-- /.position-relative -->
+		        /.position-relative
 		      </div>
-		      <!-- /.container -->
+		      /.container
 		    </section>
-		    <!-- /section -->
+		    /section -->

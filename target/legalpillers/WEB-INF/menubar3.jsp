@@ -4,7 +4,7 @@
 	<nav class="navbar navbar-expand-lg center-nav transparent navbar-light caret-none">
     	<div class="container flex-lg-row flex-nowrap align-items-center mb-1 mt-1">
         	<div class="navbar-brand w-100">
-            	<a href="${pageContext.servletContext.contextPath}">
+            	<a href="https://www.legalpillers.com">
               		<img src="/resources/assets/img/logo-1.png" srcset="/resources/assets/img/logo-1.png 2x" alt="" class="w-17"/>
             	</a>
           	</div>
@@ -15,7 +15,7 @@
             	</div>
             	
             	<ul class="navbar-nav">
-              		<li class="nav-item"><a class="nav-link" href="#!">Start a Business</a>
+              		<li class="nav-item"><a class="nav-link" href="">Start a Business</a>
                 		<ul class="dropdown-menu mega-menu mega-menu-light">
                   			<li class="mega-menu-content">
                   				<%-- <div class="row gx-0 gx-lg-3">
@@ -102,7 +102,7 @@
                 		<!--/.dropdown-menu -->
               		</li>
               
-              		<li class="nav-item"><a class="nav-link" href="#!">Taxation & Other</a>
+              		<li class="nav-item"><a class="nav-link" href="">Taxation & Other</a>
 						<ul class="dropdown-menu mega-menu mega-menu-light">
 					    	<li class="mega-menu-content">
 					        	<div class="row gx-0 gx-lg-3">
@@ -158,19 +158,19 @@
 					    <!--/.dropdown-menu -->
 					</li>
 
-		            <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#!">Trademark</a>
+		            <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="">Trademark</a>
 						<ul class="dropdown-menu">
 							<li class="nav-item"><a class="dropdown-item" target="_blank" href="/services/trademark-registration">Trademark Registration</a></li>
 						</ul>
 					</li>
               
-            		<li class="nav-item"><a class="nav-link" href="#!">Legal Help</a></li>
+            		<li class="nav-item"><a class="nav-link" href="">Legal Help</a></li>
 	            	 
 			    	<li class="nav-item"><a class="nav-link" target="_blank" href="http://blog.legalpillers.com/">Blog</a></li>
 			            	 
-			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/aboutus">About Us</a></li>
+			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/about-us">About Us</a></li>
 			            	
-			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/contactus">Contact Us</a></li>
+			    	<li class="nav-item"><a class="nav-link" target="_blank" href="/contact-us">Contact Us</a></li>
             	</ul>
             	<!-- /.navbar-nav -->
 			</div>
@@ -184,10 +184,10 @@
                   <a href="#"><i class="uil uil-facebook-f"></i></a>
                   <a href="#"><i class="uil uil-dribbble"></i></a>
                   <a href="#"><i class="uil uil-instagram"></i></a> -->
-                  <a class="nav-link" href="tel:+919625279785"  role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                  <a class="nav-link" href="tel:+918595619809"  role="button">
 		              	<i class="uil uil-outgoing-call" style="font-size: 45px; color: #0089c2;"></i>
 					</a>
-					<a class="nav-link" target="_blank" href="https://api.whatsapp.com/send?phone=9625279785" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<a class="nav-link" target="_blank" href="https://api.whatsapp.com/send?phone=918595619809" role="button">
 		              	<i class="uil uil-whatsapp" style="font-size: 45px; color:#25D366;"></i>
 					</a>
                 </nav>
@@ -206,3 +206,8 @@
       <!-- /.navbar -->
     </header>
     <!-- /header -->
+
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->

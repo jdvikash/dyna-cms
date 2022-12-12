@@ -18,6 +18,11 @@
   <link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'">
   <script defer src="/resources/assets/fontawesome-free-5.15.4-web/js/all.js"></script> <!--load all styles -->
   
+  <script src="/resources/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="/resources/assets/js/jquery.min.js"></script>
+  <script src="/resources/assets/js/plugins.js"></script>
+  <script src="/resources/assets/js/theme.js"></script>
+  
 	<script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -132,12 +137,12 @@
           <div class="col-xl-10 mx-auto">
             <div class="row gy-10 gx-lg-8 gx-xl-12">
               <div class="col-lg-8">
-                <form class="contact-form needs-validation" method="post" action="/resources/assets/php/contact.php" novalidate>
+                <form class="contact-form needs-validation" method="post" action="/services/contactUsPageQuery" novalidate modelAttribute="contactUsPageQuery">
                   <div class="messages"></div>
                   <div class="row gx-4">
                     <div class="col-md-6">
                       <div class="form-floating mb-4">
-                        <input id="form_name" type="text" name="name" class="form-control" placeholder="Jane" required>
+                        <input id="form_name" type="text" name="firstName" class="form-control" placeholder="Jane" required>
                         <label for="form_name">First Name *</label>
                         <div class="valid-feedback"> Looks good! </div>
                         <div class="invalid-feedback"> Please enter your first name. </div>
@@ -146,7 +151,7 @@
                     <!-- /column -->
                     <div class="col-md-6">
                       <div class="form-floating mb-4">
-                        <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="Doe" required>
+                        <input id="form_lastname" type="text" name="lastName" class="form-control" placeholder="Doe" required>
                         <label for="form_lastname">Last Name *</label>
                         <div class="valid-feedback"> Looks good! </div>
                         <div class="invalid-feedback"> Please enter your last name. </div>
@@ -193,7 +198,7 @@
                     </div>
                     <!-- /column -->
                     <div class="col-12">
-                      <input type="submit" class="btn btn-primary rounded-pill btn-send mb-3" value="Send message">
+                      <input type="submit" class="btn btn-primary rounded-pill btn-send mb-3" value="*Send message">
                       <p class="text-muted"><strong>*</strong> These fields are required.</p>
                     </div>
                     <!-- /column -->
@@ -263,8 +268,8 @@
       <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
     </svg>
   </div>
-  <script src="/resources/assets/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-  <script src="/resources/assets/js/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+  <script src="/resources/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="/resources/assets/js/jquery.min.js"></script>
   <script src="/resources/assets/js/plugins.js"></script>
   <script src="/resources/assets/js/theme.js"></script>
   
