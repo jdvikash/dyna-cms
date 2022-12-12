@@ -9,7 +9,7 @@
     </div>
     <!-- /.row -->
     <div class="row gx-md-8 gy-8">
-      <div class="col-md-6 col-lg-4">
+      <div class="col-md-6 col-lg-4 adv_choose">
         <div class="icon btn btn-block btn-lg disabled mb-5"> 
         	<img src="/resources/assets/img/brands/Startups.png" class="svg-inject icon-svg icon-svg-md text-yellow me-4" alt="" />
         	<!-- <i class="uil uil-phone-volume"></i> -->
@@ -21,7 +21,7 @@
         <a href="#" class="hover link-primary" style="font-size: xxx-large;"><i class="uil uil-arrow-right"></i></a>
       </div>
       <!--/column -->
-      <div class="col-md-6 col-lg-4">
+      <div class="col-md-6 col-lg-4 adv_choose">
         <div class="icon btn btn-block btn-lg disabled mb-5"> 
         	<!-- <i class="uil uil-shield-exclamation"></i> -->
         	<img src="/resources/assets/img/brands/Legal.png" class="svg-inject icon-svg icon-svg-md text-yellow me-4" alt="" />
@@ -31,7 +31,7 @@
         <a href="#" class="hover link-primary" style="font-size: xxx-large;"><i class="uil uil-arrow-right"></i></a>
       </div>
       <!--/column -->
-      <div class="col-md-6 col-lg-4">
+      <div class="col-md-6 col-lg-4 adv_choose">
         <div class="icon btn btn-block btn-lg disabled mb-5"> 
         	<img src="/resources/assets/img/brands/CA_Support.png" class="svg-inject icon-svg icon-svg-md text-yellow me-4" alt="" />
         	<!-- <i class="uil uil-laptop-cloud"></i> -->

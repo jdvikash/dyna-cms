@@ -7,7 +7,7 @@
             <p class="lead fs-lg mb-7">Easily start and operate your business with Industry Experts at one place.</p>
             <div class="d-flex justify-content-center justify-content-lg-start" data-cues="slideInDown" data-group="page-title-buttons" data-delay="900">
               <span><a class="btn btn-lg btn-primary rounded me-2">Call Now</a></span>
-              <span><a class="btn btn-lg btn-green rounded">Book Appointment</a></span>
+              <span><a class="btn btn-lg btn-green rounded" target="_blank" href="https://api.whatsapp.com/send?phone=8595619809" role="button">Book Appointment</a></span>
             </div>
           </div>
           <!-- /column -->

@@ -54,7 +54,7 @@
 										     		<h4>Company Registration</h4>
 										            <p class="mb-2">Done Your Company Register by CA only at Rs. <b>2999</b>/-* in just 7 days.</p>
 										            <!-- <small>Get Benefit worth Rs. 20,000/- Free</small> -->
-										            <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+										            <h2 class="fs-15 text-uppercase text-navy"><a href="/services/online-company-registration">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 										            
 									                <div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -105,7 +105,7 @@
 								                  	<h4>Private Limited Registration</h4>
 								                  	<p class="mb-2">Apply your Company Register by CA in just Rs. <b>2999</b>/-* in just 7 days.</p>
 								                  	<!-- <small>Get Benefit worth Rs. 20,000/- Free</small> -->
-								                  	<h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+								                  	<h2 class="fs-15 text-uppercase text-navy"><a href="/services/private-limited-company-registration">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 								                  	
 								                  	<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -158,7 +158,7 @@
 				                  					<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/megaphone.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 									                <h4>LLP Registration Online</h4>
 									                <p class="mb-2">Get your LLP Register By CA @ just Rs. <b>2999</b>/-* in 7 days.</p>
-									                <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+									                <h2 class="fs-15 text-uppercase text-navy"><a href="/services/limited-liability-registration">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 									                <div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
 													    <div class="card-header" id="headingOne" style="padding: 0.9rem 1rem 0.85rem;">
@@ -194,7 +194,7 @@
 			                  			<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/megaphone.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 				                  		<h4>OPC Registration</h4>
 				                  		<p class="mb-2">Get your OPC Register By CA @ just Rs. 2999/-* in 7 days.</p>
-									                <h2 class="fs-15 text-uppercase text-navy">GET BENEFIT WORTH RS. 20,000/- FREE</h2>
+									                <h2 class="fs-15 text-uppercase text-navy"><a href="/services/one-person-company-registration">GET BENEFIT</a> WORTH RS. 20,000/- FREE</h2>
 				                  		
 				                  		<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -247,7 +247,7 @@
 							                	<div class="card-body" style="padding: 2rem 2rem 0.3rem 2rem;">
 							                  		<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/megaphone.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 										     		<h4>FSSAI License Registration</h4>
-										            <p class="mb-2">Get you FSSAI License Applied in just 5 days @ Rs. 2499/-*.</p>
+										            <p class="mb-2"><a href="/services/fssai-license-registration">Get you FSSAI License</a> Applied in just 5 days @ Rs. 2499/-*.</p>
 										            <div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
 													    <div class="card-header" id="headingOne" style="padding: 0.9rem 1rem 0.85rem;">
@@ -285,7 +285,7 @@
 							                  		<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/megaphone.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 								                  	<h4>Drug License Registration</h4>
 								                  	<p class="mb-2">Get you Drug License License Applied in just 10 Days @ Rs. 9999/-*.</p>
-								                  	<h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+								                  	<h2 class="fs-15 text-uppercase text-navy"><a href="/services/drug-licence">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 								                  	
 								                  	<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -326,7 +326,7 @@
 				                  					<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/megaphone.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 									                <h4>Import Export Code</h4>
 									                <p class="mb-2">Get Your Import Export Code Applied in just 15 minutes @ Rs. 2499/-.</p>
-									                <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+									                <h2 class="fs-15 text-uppercase text-navy"><a href="/services/import-export-code">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 									                
 													<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -395,7 +395,7 @@
 							                  		<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 										     		<h4>Trademark Registration Online</h4>
 										            <p class="mb-2">Get your Trademark Applied in just 1 days @ Rs. 1499/-*.</p>
-										            <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+										            <h2 class="fs-15 text-uppercase text-navy"><a href="/services/trademark-registration">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 										            
 										            <div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -476,7 +476,7 @@
 				                  					<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 									                <h4>MSME Registration Online</h4>
 									                <p class="mb-2">Get Your MSME applied in just 1 day @ 999/-* Package includes.</p>
-									                <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+									                <h2 class="fs-15 text-uppercase text-navy"><a href="/services/msme-registration-online">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 									                
 													<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -559,7 +559,7 @@
 							                  		<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 										     		<h4>Income Tax Return</h4>
 										            <p class="mb-2">File Your Income tax Return in just few days @ Rs. 999/-*.</p>
-										            <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+										            <h2 class="fs-15 text-uppercase text-navy"><a href="/services/income-tax-return">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 										            
 													<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -596,7 +596,7 @@
 							                  		<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 								                  	<h4>New GST Registration</h4>
 								                  	<p class="mb-2">Get your GST Applied in just 1 day @ Rs. 699/-*.</p>
-								                  	<h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+								                  	<h2 class="fs-15 text-uppercase text-navy"><a href="/services/gst-registration">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 								                  	
 													<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">
@@ -635,7 +635,7 @@
 				                  					<div class="icon btn btn-circle btn-lg disabled mb-3"> <img src="/resources/assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" /> </div>
 									                <h4>GST Return Filing</h4>
 									                <p class="mb-2">Get Your GST Return Filing in just few days @ Rs. 299/-*.</p>
-									                <h2 class="fs-15 text-uppercase text-navy">Get Benefit worth Rs. 20,000/- Free</h2>
+									                <h2 class="fs-15 text-uppercase text-navy"><a href="/services/gst-returns">Get Benefit</a> worth Rs. 20,000/- Free</h2>
 									                
 													<div class="accordion accordion-wrapper" id="accordionExample">
 													  <div class="card accordion-item shadow-none" style="margin-bottom: 5px;">

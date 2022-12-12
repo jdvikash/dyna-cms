@@ -1,5 +1,9 @@
 <%@ taglib uri = "http://java.sun.com/jsp/jstl/core" prefix = "c" %>
 
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <header class="wrapper mb-1">
 	<nav class="navbar navbar-expand-lg center-nav transparent navbar-light caret-none">
     	<div class="container flex-lg-row flex-nowrap align-items-center mb-1 mt-1">

@@ -12,7 +12,7 @@
     	<div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 gx-lg-6 gy-6 justify-content-center">
     	<!-- <div class="row grid-view gx-lg-0 gy-0 justify-content-center"> -->
     	
-      		<div class="col">
+      		<div class="col work_processhome">
         		<div class="card shadow-lg h-100 align-items-center">
 		        	<div class="card-body align-items-center px-3 py-6 p-md-8 text-center">
 		          		<span class="icon btn btn-circle btn-aqua disabled"><span class="number fs-25">1</span></span><br><br>
@@ -25,7 +25,7 @@
       		</div>
       		<!--/column -->
       		
-	      <div class="col">
+	      <div class="col work_processhome">
 	        <div class="card shadow-lg h-100 align-items-center">
 	          <div class="card-body align-items-center px-3 py-6 p-md-8 text-center">
 	          	<span class="icon btn btn-circle btn-aqua disabled"><span class="number fs-25">2</span></span><br><br>
@@ -38,7 +38,7 @@
 	      </div>
 	      <!--/column -->
 	      
-	      <div class="col">
+	      <div class="col work_processhome">
 	        <div class="card shadow-lg h-100 align-items-center">
 	          <div class="card-body align-items-center px-3 py-6 p-md-8 text-center">
 	          	<span class="icon btn btn-circle btn-aqua disabled"><span class="number fs-25">3</span></span><br><br>
@@ -51,7 +51,7 @@
 	      </div>
 	      <!--/column -->
 	      
-	      <div class="col">
+	      <div class="col work_processhome">
 	        <div class="card shadow-lg h-100 align-items-center">
 	          <div class="card-body align-items-center px-3 py-6 p-md-8 text-center">
 	          	<span class="icon btn btn-circle btn-aqua disabled"><span class="number fs-25">4</span></span><br><br>
