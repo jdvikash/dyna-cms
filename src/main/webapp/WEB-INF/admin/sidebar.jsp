@@ -15,9 +15,14 @@
                         <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="/admin/services" aria-expanded="false"><i class="mdi mdi-chart-bubble"></i><span
                                     class="hide-menu">Services</span></a></li>
-                        <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
+                        
+                        <% String isOwner = (String) request.getSession().getAttribute("OWNER"); %>
+					    <% if (isOwner.equals("YES")) { %> 
+					    	 <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="/admin/serviceRequests" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span
-                                    class="hide-menu">Service Requests</span></a></li>
+                                    class="hide-menu">Service Requests</span></a></li>				
+					    <% }%>
+                        
                         
                         <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="/admin/homePageQueries" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span

@@ -106,6 +106,11 @@ public class AdminController {
 			if (user != null) {
 //			request.getSession().setAttribute("admin", user.getId() == 1 ? "admin" : "");
 				request.getSession().setAttribute("USERNAME", user.getUsername());
+				System.out.println("USERNAME: "+user.getUsername()+" getAdminType:"+user.getAdminType());
+				if(user.getAdminType()==0)
+					request.getSession().setAttribute("OWNER", "YES");
+				else
+					request.getSession().setAttribute("OWNER", "NO");
 				// request.getSession().setAttribute("USERID", user.getId());
 
 //			if (user.getModules() != null) {
