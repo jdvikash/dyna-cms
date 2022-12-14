@@ -1,5 +1,11 @@
 <%@ taglib uri = "http://java.sun.com/jsp/jstl/core" prefix = "c" %>
 
+<style>
+.dropdown-menu{
+	box-shadow: 5px 5px 10px #ddd !important;
+}
+</style>
+<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
