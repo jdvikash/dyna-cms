@@ -1,6 +1,6 @@
 	<meta name="keywords" content="Legalpillers, legalpillers">
 	
-	<link rel="shortcut icon" href="/resources/assets/img/favicon.png">
+	<link rel="shortcut icon" href="/resources/assets/img/favicon.ico">
 	<link rel="stylesheet" href="/resources/assets/css/plugins.css">
 	<link rel="stylesheet" href="/resources/assets/css/style.css">
 	<link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'">
