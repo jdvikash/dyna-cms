@@ -10,7 +10,7 @@
   <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup">
   <meta name="author" content="elemis">
   <title>Online CA | Company Registration | Income Tax Consultants | LegalPillers</title>
-  <link rel="shortcut icon" href="/resources/assets/img/favicon.png">
+  <link rel="shortcut icon" href="/resources/assets/img/favicon.ico">
   <link rel="stylesheet" href="/resources/assets/css/plugins.css">
   <link rel="stylesheet" href="/resources/assets/css/style.css">
   <%-- <link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'"> --%>
