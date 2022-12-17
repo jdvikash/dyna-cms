@@ -12,7 +12,7 @@
   <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup">
   <meta name="author" content="elemis">
   <title>Contact Us | LegalPillers</title>
-  <link rel="shortcut icon" href="/resources/assets/img/favicon.png">
+  <link rel="shortcut icon" href="/resources/assets/img/favicon.ico">
   <link rel="stylesheet" href="/resources/assets/css/plugins.css">
   <link rel="stylesheet" href="/resources/assets/css/style.css">
   <link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'">
@@ -235,7 +235,7 @@
                   <div>
                     <h5 class="mb-1">E-mail</h5>
                     <p class="mb-0"><a href="mailto:info@legalpillers.com" class="link-body">info@legalpillers.com</a></p>
-                    <p><a href="mailto:info@legalpillers.com" class="link-body">info@legalpillers.com</a></p>
+                  
                   </div>
                 </div>
               </div>
@@ -252,7 +252,7 @@
     <!-- /section -->
     <section class="wrapper bg-light">
       <div class="map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12689.82598376783!2d-122.02156526949733!3d37.3317!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x63bb79532baa6af4!2sApple%20Campus!5e0!3m2!1sen!2str!4v1583842280816!5m2!1sen!2str" style="width:100%; height: 500px; border:0" allowfullscreen></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.927697549081!2d77.28457381447662!3d28.661883489504007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb6b72fbaf99%3A0x3968bde402bb9428!2sLegal%20Pillers%20%7C%20CA%20Firm!5e0!3m2!1sen!2sin!4v1671255728489!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <!-- /.map -->
     </section>
