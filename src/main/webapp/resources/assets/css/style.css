@@ -5435,8 +5435,8 @@ textarea.form-control.is-invalid {
   }
 
   .navbar-expand-lg .navbar-nav .nav-link {
-    padding-right: 1rem;
-    padding-left: 1rem;
+    padding-right: 0.6rem;
+    padding-left: 0.6rem;
   }
 
   .navbar-expand-lg .navbar-nav-scroll {
