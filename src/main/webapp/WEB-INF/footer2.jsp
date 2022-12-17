@@ -4,12 +4,12 @@
       <div class="row gy-6 gy-lg-0">
         <div class="col-md-4 col-lg-3">
           <div class="widget">
-          	<!-- <h4 class="text-gradient gradient-3" style="margin-bottom: 0;">Payment Accepted</h4> -->
-          	<h4  class="widget-title text-white mb-3" style="margin-bottom: 0;">Payment Accepted</h4>
-          	
-          	<hr class="my-3" style="color:white; height:2px;" />
-          	
-          	<nav class="nav social social-white mb-3">
+            <!-- <h4 class="text-gradient gradient-3" style="margin-bottom: 0;">Payment Accepted</h4> -->
+            <h4  class="widget-title text-white mb-3" style="margin-bottom: 0;">Payment Accepted</h4>
+            
+            <hr class="my-3" style="color:white; height:2px;" />
+            
+            <nav class="nav social social-white mb-3">
               <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-visa"></i></a>
               <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-paypal"></i></a>
               <a href="#" style="font-size: 1.4rem;"><i class="fab fa-cc-amex"></i></a>
@@ -80,7 +80,7 @@
             <h4 class="widget-title text-white mb-3">Contact Us</h4>
             <hr class="my-3" style="color:white; height:2px;" />
             
-            <address class="pe-xl-15 pe-xxl-17">Legal Pillers<br> C-49, Near Bikaner,<br> East Krishna Nagar, Krishna Nagar,<br> Delhi, 110051</address>
+            <address class="pe-xl-15 pe-xxl-17"><a href="https://www.google.com/maps/dir//legalpillers+ca+services+krishna+nagar/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x390cfb6b72fbaf99:0x3968bde402bb9428?sa=X&ved=2ahUKEwjgsM7k6NL6AhWXS2wGHSKkAyIQ9Rd6BAgFEAU">Legal Pillers<br>  C-49, near Bikaner, <br>East Krishna Nagar, Krishna Nagar, <br>Delhi, 110051</a></address>
             <a href="mailto:#"><i class="uil uil-envelope-open"></i> info@legalpillers.com</a><br>
             <a href=""><i class="uil uil-outgoing-call"></i> <span>+91 9267941961</span></a> <br>
             <a href=""><i class="uil uil-whatsapp"></i> <span>+91 9625279785</span></a>
