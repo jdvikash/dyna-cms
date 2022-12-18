@@ -59,7 +59,7 @@ public class AppController {
 		return "contactus";
 	}
 	
-	@Autowired
+	/*@Autowired
     private ResourceLoader resourceLoader;
 	
 	@RequestMapping("/robots.txt")
@@ -72,5 +72,5 @@ public class AppController {
     @ResponseBody
     public String sitemape() throws IOException {
 		return IOUtils.toString(resourceLoader.getResource("/WEB-INF/sitemap.xml").getInputStream());
-    }
+    }*/
 }
