@@ -38,7 +38,7 @@ public class AdminController {
 	public String viewIndex(HttpServletRequest request, Model model) {
 		try {
 			if ("GET".equalsIgnoreCase(request.getMethod())) {
-				if (!hasLoggedIn(request)) {
+				if (notLoggedIn(request)) {
 					return "admin/login";
 				} else {
 					return "redirect:/admin/services";
@@ -52,11 +52,8 @@ public class AdminController {
 	}
 
 	@GetMapping("/services")
-	public String viewServices(HttpServletRequest request,Model model) {
+	public String viewServices(Model model) {
 		// model.addAttribute("books", bookService.getBooks());
-		if(!hasLoggedIn(request)) {
-			return "redirect:/admin/";
-		}
 		return "admin/services";
 	}
 
@@ -90,7 +87,7 @@ public class AdminController {
 //		}
 
 			if ("GET".equalsIgnoreCase(request.getMethod())) {
-				if (!hasLoggedIn(request))
+				if (notLoggedIn(request))
 					return "admin/login";
 				else {
 					return "redirect:/admin/services";
@@ -106,11 +103,6 @@ public class AdminController {
 			if (user != null) {
 //			request.getSession().setAttribute("admin", user.getId() == 1 ? "admin" : "");
 				request.getSession().setAttribute("USERNAME", user.getUsername());
-				System.out.println("USERNAME: "+user.getUsername()+" getAdminType:"+user.getAdminType());
-				if(user.getAdminType()==0)
-					request.getSession().setAttribute("OWNER", "YES");
-				else
-					request.getSession().setAttribute("OWNER", "NO");
 				// request.getSession().setAttribute("USERID", user.getId());
 
 //			if (user.getModules() != null) {
@@ -147,13 +139,11 @@ public class AdminController {
 		return "admin/login";
 	}
 
-	public static boolean hasLoggedIn(HttpServletRequest request) {
-		System.out.println("session username is  "+request.getSession().getAttribute("USERNAME"));
-		//if (request.getSession(false) != null && (request.getSession(false).getAttribute("USERID")) != null) {
-		if (request.getSession() != null && (request.getSession().getAttribute("USERNAME")) != null) {
-			return true;
+	public static boolean notLoggedIn(HttpServletRequest request) {
+		if (request.getSession(false) != null && (request.getSession(false).getAttribute("USERID")) != null) {
+			return false;
 		}
-		return false;
+		return true;
 	}
 
 	@RequestMapping(value = "/logout")
@@ -161,8 +151,6 @@ public class AdminController {
 			RedirectAttributes redirectAttributes) {
 
 		request.getSession().invalidate();
-		request.getSession().setAttribute("USERNAME", null);
-		request.getSession().removeAttribute("USERNAME");
 		redirectAttributes.addFlashAttribute("message", "");
 		redirectAttributes.addFlashAttribute("error", "");
 
@@ -170,26 +158,18 @@ public class AdminController {
 	}
 	
 	@GetMapping("/serviceRequests")
-	public String viewServiceRequests(HttpServletRequest request,Model model) {
-		if(!hasLoggedIn(request)) {
-			return "redirect:/admin/";
-		}
+	public String viewServiceRequests(Model model) {
+		// model.addAttribute("books", bookService.getBooks());
 		return "admin/serviceRequests";
 	}
 	
 	@GetMapping("/homePageQueries")
-	public String homePageMessages(HttpServletRequest request,Model model) {
-		if(!hasLoggedIn(request)) {
-			return "redirect:/admin/";
-		}
+	public String homePageMessages() {
 		return "admin/homePageMessages";
 	}
 	
 	@GetMapping("/contactUsQueries")
-	public String contactUsMessages(HttpServletRequest request,Model model) {
-		if(!hasLoggedIn(request)) {
-			return "redirect:/admin/";
-		}
+	public String contactUsMessages() {
 		return "admin/contactUsMessages";
 	}
 
