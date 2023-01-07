@@ -9,7 +9,7 @@
   	
   	<!-- Analytics Code -->
 
-	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174668066-1"></script>
+<!-- 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174668066-1"></script>
 	<script>
 	  window.dataLayer = window.dataLayer || [];
 	  function gtag(){dataLayer.push(arguments);}
@@ -26,7 +26,7 @@
 	
 	  gtag('config', 'AW-666922201', {'allow_enhanced_conversions': true }  );
 	</script>
-	
+	 -->
 	
 	<!-- Google Search Console -->
 	<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
@@ -34,7 +34,7 @@
 	
 	<!-- PPC Code -->
 	
-	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174668066-1"></script>
+<!-- 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174668066-1"></script>
 	<script>
 	  window.dataLayer = window.dataLayer || [];
 	  function gtag(){dataLayer.push(arguments);}
@@ -59,7 +59,7 @@
 	  gtag('js', new Date());
 	  gtag('config','AW-338825096', {'allow_enhanced_conversions':true});
 	</script>
-	
+	 -->
 	<script>
 		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
