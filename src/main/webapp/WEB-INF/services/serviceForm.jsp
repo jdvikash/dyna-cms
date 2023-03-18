@@ -29,7 +29,7 @@
 						                
 						                <div class="col-md-12">
 						                	<div class="form-floating mb-4">
-						                        <input id="form_email" type="email" name="email" class="form-control" placeholder="jane.doe@example.com" required>
+						                        <input id="form_email" type="email" onchange="makeCaptchaRequired();" name="email" class="form-control" placeholder="jane.doe@example.com" required>
 						                        <label for="form_email">Email *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
 						                        <div class="invalid-feedback"> Please provide a valid email address. </div>
@@ -52,8 +52,10 @@
 						                <!-- /column -->
 						               	
 						               	<div class="col-12">
+						               		<div class="captcha-required" style="display:none;color:#dc3545;" >Please select on captcha. </div>
+						               		<div class="g-recaptcha" data-sitekey="6LeGMnokAAAAAOM4bmA6v5Rm70gX5eJJqzvTSzQW"></div>
 						                	<!-- <input type="submit" class="btn btn-primary rounded-pill btn-send mb-3" value="Submit" /> -->
-						                    <input type="submit" class="btn btn-primary btn-send w-100" value="Submit" />
+						                    <input type="submit" onclick="validateCaptcha();" class="sendBtn btn btn-primary btn-send w-100" value="Submit" />
 						                    <!-- <p class="text-muted"><strong>*</strong> These fields are required.</p> -->
 						                </div>
 						                <!-- /column -->
@@ -69,18 +71,26 @@
 									d = n.getDate();
 									document.getElementById("cdate").value = d + "/" + m + "/" + y;	
 							</script>
+							<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
 							<script type="text/javascript">
-
-									document.getElementById("url").value = window.location.href;	
-							</script>
-								<script type="text/javascript">
-
-	
+								document.getElementById("url").value = window.location.href;	
+								function makeCaptchaRequired() {
+									$("textarea#g-recaptcha-response.g-recaptcha-response").prop("required",true);
+								};
+								function validateCaptcha(){
+									if($("textarea#g-recaptcha-response.g-recaptcha-response").val()==""){
+										$(".captcha-required").show();
+									}else{
+										$(".captcha-required").hide();
+									}
+								};
+								
 								const scriptURL = 'https://script.google.com/macros/s/AKfycbw7jZWOpYF1VTTGiO44TP9u6BemSUD5z0iZ-jCnrosmx7rYMhOh7GE-M-GnCgIoERchGQ/exec'
 								const form = document.forms['google-sheet']
 
 								form.addEventListener('submit', e => {
-
+										
+									
 										e.preventDefault()
 										fetch(scriptURL, { method: 'POST', body: new FormData(form)}).then(response => true)
 										.catch(error => console.error('Error!', error.message))

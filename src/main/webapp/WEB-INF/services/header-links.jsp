@@ -1,10 +1,12 @@
 	<meta name="keywords" content="Legalpillers, legalpillers">
 	
-	<link rel="shortcut icon" href="/resources/assets/img/favicon.ico">
+	<link rel="shortcut icon" href="/resources/assets/img/favicon.png">
 	<link rel="stylesheet" href="/resources/assets/css/plugins.css">
 	<link rel="stylesheet" href="/resources/assets/css/style.css">
 	<link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'">
   	<script defer src="/resources/assets/fontawesome-free-5.15.4-web/js/all.js"></script>
+  	<script src="https://www.google.com/recaptcha/api.js"></script>
+  	<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" /> 
   	<!--load all styles -->
   	
   	<!-- Analytics Code -->

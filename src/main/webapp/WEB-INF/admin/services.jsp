@@ -21,7 +21,7 @@
 
 	<script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
-
+	    
 <body>
     <jsp:include page="preloader.jsp" />
     
@@ -136,7 +136,7 @@
             <!-- ============================================================== -->
             <footer class="footer text-center">
                 All Rights Reserved by Legalpillers. Designed and Developed by <a
-                    href="https://www.wrappixel.com">Legalpillers</a>.
+                    href="https://www.legalpillers.com/">Legalpillers</a>.
             </footer>
             <!-- ============================================================== -->
             <!-- End footer -->
@@ -171,17 +171,27 @@
 	<script src="/resources/moment/moment-timezone-with-data.min.js"></script>
     
     <script>
-		 function showDeleteAlert(id){
-				// swal("hello..."+url);
-				 swal({
-					 title:"Are you sure to disable ?",
-					 text:"You will not be able to recover this data!!",
-					 type:"warning",showCancelButton:!0,confirmButtonColor:"#DD6B55",confirmButtonText:"Yes, disable it !!",closeOnConfirm:!1
-					 },function(){
-					 var url="/user/disable/"+id;
-					 window.location = url;
-					 });
-			 }
+	    $( document ).ready(function() {
+	    	if(localStorage.getItem('username') == null  || localStorage.getItem('username') == ""){
+	    		$("#main-wrapper").hide();
+	        	window.location.replace("/admin/");
+	        }	
+	    	if(localStorage.getItem('role') != 0){
+	    		$(".service-req").hide();
+	        }
+	    });
+		
+	    function showDeleteAlert(id){
+			// swal("hello..."+url);
+			 swal({
+				 title:"Are you sure to disable ?",
+				 text:"You will not be able to recover this data!!",
+				 type:"warning",showCancelButton:!0,confirmButtonColor:"#DD6B55",confirmButtonText:"Yes, disable it !!",closeOnConfirm:!1
+				 },function(){
+				 var url="/user/disable/"+id;
+				 window.location = url;
+				 });
+		 }
 		
 		// var orgId = 0;
 		/* if ($.fn.dataTable.isDataTable('#zero_config')) {

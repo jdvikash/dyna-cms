@@ -15,7 +15,7 @@
 }
 
 </style>
-<nav class="navbar navbar-expand-lg extended navbar-light navbar-bg-light" style="background-color: #f1f5fd !important;">
+<nav class="navbar navbar-expand-lg extended navbar-light navbar-bg-light">
 
   <div class="container flex-lg-column">
     <div class="topbar d-flex flex-row w-100 justify-content-between align-items-center">

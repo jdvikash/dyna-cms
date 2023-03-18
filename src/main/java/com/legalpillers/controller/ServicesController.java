@@ -7,15 +7,21 @@ import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpEntity;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
+import org.springframework.util.LinkedMultiValueMap;
+import org.springframework.util.MultiValueMap;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.client.RestTemplate;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import com.legalpillers.model.ContactUsPageQuery;
@@ -34,6 +40,7 @@ import com.legalpillers.services.ServicesService;
 @Controller
 @RequestMapping("/services")
 public class ServicesController {
+	private final String CMS_SERVICE_URL = "https://www.legalpillers.in/new-lead.php";
 	
 	final Logger logger = LoggerFactory.getLogger(ServicesController.class);
 	
@@ -164,7 +171,6 @@ public class ServicesController {
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
-
 		return responsePage;
 	}
 
@@ -253,6 +259,7 @@ public class ServicesController {
 				ServiceRequests savedRequest = serviceRequestsService.save(request);
 				if (savedRequest != null) {
 					redirectAttributes.addFlashAttribute("message", "Saved Successfully!");
+					saveServiceRequestToCMS(savedRequest);
 					return "services/service-request-success";
 				}
 			} else {
@@ -265,6 +272,29 @@ public class ServicesController {
 		}
 
 		return "services/service-request-failed";
+	}
+	
+	//Posting service request to PHP API
+	public void saveServiceRequestToCMS(ServiceRequests request) {
+
+	    HttpHeaders headers = new HttpHeaders();
+	    headers.setContentType(MediaType.MULTIPART_FORM_DATA);
+
+	    MultiValueMap<String, Object> formData = new LinkedMultiValueMap<>();
+	   
+	    formData.add("name", request.getName());
+	    formData.add("email", request.getEmail());
+	    formData.add("mobile", request.getMobile());
+	    formData.add("service", request.getService().getName());
+	    logger.info("saveServiceRequestToCMS form data: "+formData);
+
+	    HttpEntity<MultiValueMap<String, Object>> requestEntity= new HttpEntity<>(formData, headers);
+
+	    RestTemplate restTemplate = new RestTemplate();
+	    String result = restTemplate.postForEntity(CMS_SERVICE_URL, requestEntity,
+	        String.class).getBody().toString();
+
+	    logger.info("saveServiceRequestToCMS response: "+result);
 	}
 	
 	@PostMapping("/homePageQuery")

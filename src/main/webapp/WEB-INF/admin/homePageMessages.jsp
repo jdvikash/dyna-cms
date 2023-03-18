@@ -73,7 +73,7 @@
                 </div>
             </div>
             <footer class="footer text-center">
-                All Rights Reserved by Legalpillers. Designed and Developed by <a href="https://www.wrappixel.com">Legalpillers</a>.
+                All Rights Reserved by Legalpillers. Designed and Developed by <a href="https://www.legalpillers.com/">Legalpillers</a>.
             </footer>
         </div>
     </div>
@@ -90,6 +90,15 @@
 	<script src="/resources/moment/moment-timezone-with-data.min.js"></script>
     
     <script>
+	    $( document ).ready(function() {
+	    	if(localStorage.getItem('username') == null  || localStorage.getItem('username') == ""){
+	    		$("#main-wrapper").hide();
+	        	window.location.replace("/admin/");
+	        }	
+	    	if(localStorage.getItem('role') != 0){
+	    		$(".service-req").hide();
+	        }
+	    });
 		$('#zero_config').dataTable().fnDestroy();
 	   	
 	   	var timezone;

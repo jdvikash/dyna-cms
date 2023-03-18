@@ -81,7 +81,7 @@
           <div class="col-lg-7 mt-lg-n10 text-center text-lg-start" data-cues="slideInDown" data-group="page-title" data-delay="600">
             
             <p class="lead fs-25 lh-sm mb-2 px-md-10 px-lg-0">Apply Today and get huge Discount</p>
-            <h1 class="display-2 mb-2">80A and 12A Registration Online</h1>
+            <h1 class="display-2 mb-2">80G and 12A Registration Online</h1>
             <p class="lead fs-25 lh-sm mb-8 px-md-10 px-lg-0">We have Issued More that 1000+ Certificates</p>
             
             <div class="row">

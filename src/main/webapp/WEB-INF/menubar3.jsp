@@ -5,7 +5,7 @@
 	box-shadow: 5px 5px 10px #ddd !important;
 }
 </style>
-<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
+<!-- <meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" /> -->
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -129,6 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 					                      		<ul class="list-unstyled">
 					                        		<li><a class="dropdown-item" target="_blank" href="/services/import-export-code/">Import Export Code</a></li>
 													<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/income-tax-return/">Income Tax Return</a></li>
+													<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/tax-planning/">Tax Planning</a></li>
 													<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/online-iso-certification/">Online ISO Certification</a></li>
 													<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/msme-registration-online/">MSME Registration Online</a></li>
 													<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/drug-licence/">Drug Licence</a></li>
@@ -143,8 +144,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 											<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/roc-compliance-of-llp/">ROC compliance of LLP</a></li>
 											<li><a class="dropdown-item" target="_blank" rel="noopener" href="/services/roc-compliances-of-pvt-ltd-opc/">ROC Compliance of Private Limited</a></li>
 											<li><a class="dropdown-item" target="_blank" href="/services/xbrl-filing-online/">XBRL Filing Online</a></li>
-											<li><a class="dropdown-item"  href="#!">Term and Conditions</a></li>
-											<li><a class="dropdown-item"  href="#!">Franchise Agreement</a></li>
+											<li><a class="dropdown-item" href="#!">Term and Conditions</a></li>
+											<li><a class="dropdown-item" href="#!">Franchise Agreement</a></li>
 					                  	</ul>
 									</div>
 					                <!--/column -->

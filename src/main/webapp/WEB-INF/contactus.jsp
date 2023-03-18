@@ -12,7 +12,7 @@
   <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup">
   <meta name="author" content="elemis">
   <title>Contact Us | LegalPillers</title>
-  <link rel="shortcut icon" href="/resources/assets/img/favicon.ico">
+  <link rel="shortcut icon" href="/resources/assets/img/favicon.png">
   <link rel="stylesheet" href="/resources/assets/css/plugins.css">
   <link rel="stylesheet" href="/resources/assets/css/style.css">
   <link rel="preload" href="/resources/assets/css/fonts/dm.css" as="style" onload="this.rel='stylesheet'">
@@ -23,13 +23,14 @@
   <script src="/resources/assets/js/jquery.min.js"></script>
   <script src="/resources/assets/js/plugins.js"></script>
   <script src="/resources/assets/js/theme.js"></script>
-  <script>
+  
+   <script>
 		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 		})(window,document,'script','dataLayer','GTM-MCMX8RW');
-	</script>
+   </script>
   
 	<script type="application/ld+json">
 {
@@ -100,11 +101,11 @@
     <jsp:include page="menubar3.jsp" />
     <!-- /header -->
     
-    <section class="wrapper bg-dark text-white">
+    <section class="wrapper bg-soft-primary image-wrapper bg-image bg-full" data-image-src="/resources/assets/img/Slider_BG.jpg">
       <div class="container pt-18 pt-md-20 pb-21 pb-md-21 text-center">
         <div class="row">
           <div class="col-sm-10 col-md-8 col-lg-6 col-xl-6 col-xxl-5 mx-auto">
-            <h1 class="display-1 text-white mb-3">Get in Touch</h1>
+            <h1 class="display-1 mb-3">Get in Touch</h1>
             <p class="lead px-xl-10 px-xxl-10">Have any questions? Reach out to us from our contact form and we will get back to you shortly.</p>
           </div>
           <!-- /column -->

@@ -18,7 +18,7 @@
                         
                         <%-- <% String isOwner = (String) request.getSession().getAttribute("OWNER"); %>
 					    <% if (isOwner.equals("YES")) { %>  --%>
-					    	 <li class="sidebar-item"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
+					    	 <li class="sidebar-item service-req"> <a class="sidebar-link waves-effect waves-dark sidebar-link"
                                 href="/admin/serviceRequests" aria-expanded="false"><i class="mdi mdi-border-inside"></i><span
                                     class="hide-menu">Service Requests</span></a></li>				
 					    <%-- <% }%> --%>
@@ -127,3 +127,4 @@
         <!-- ============================================================== -->
         <!-- End Left Sidebar - style you can find in sidebar.scss  -->
         <!-- ============================================================== -->
+        

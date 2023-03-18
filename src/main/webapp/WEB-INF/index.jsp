@@ -21,9 +21,9 @@
 		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 		})(window,document,'script','dataLayer','GTM-MCMX8RW');
-	</script>
-  
-	<style>
+  </script>
+	
+  <style>
 		body {
 		  font-family: Arial, Helvetica, sans-serif;
 		}

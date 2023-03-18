@@ -201,6 +201,7 @@
         <!-- ============================================================== -->
         
         <script type="text/javascript">
+	        
 	    	function test(){
 	    		Swal.fire({
 	    			  title: 'Are you sure?',
@@ -231,6 +232,8 @@
 		  		 	//closeOnConfirm:!1
 		  		}).then((result) => {
   			  		if (result.isConfirmed) {
+  			  			localStorage.setItem('username',null);
+  			  			localStorage.removeItem('username');
 		  		 		var url="/admin/logout";
 		  		 		window.location = url;
   			  		}

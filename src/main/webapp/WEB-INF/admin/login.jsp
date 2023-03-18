@@ -20,10 +20,49 @@
     <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
     <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
 <![endif]-->
+
+<style>
+	.login{
+		background-image:url("/resources/assets/img/Slider_BG.jpg");
+	}
+</style>
 </head>
 
-<body>
+<body class="login">
+	<%
+	String userName = "";
+	int roleType = 1;
+	if(request.getAttribute("username")!=null)
+		userName = (String) request.getAttribute("username");
+	
+	if(request.getAttribute("role_type") !=null )
+		roleType = (Integer) request.getAttribute("role_type");
+	
+	System.out.println("login.jsp username ["+userName+"] having role type:["+roleType+"]");
+	%>
+	
     <div class="main-wrapper">
+        <!-- ============================================================== -->
+        <!-- Preloader - style you can find in spinners.css -->
+        <!-- ============================================================== -->
+        <div class="preloader">
+            <div class="lds-ripple">
+                <div class="lds-pos"></div>
+                <div class="lds-pos"></div>
+            </div>
+            
+        </div>
+        <div style="display:none">
+        	<div id="username"><%=userName %></div>
+            <div id="role"><%=roleType %></div>
+        </div>
+        <!-- ============================================================== -->
+        <!-- Preloader - style you can find in spinners.css -->
+        <!-- ============================================================== -->
+        <!-- ============================================================== -->
+        <!-- Login box.scss -->
+        <!-- ============================================================== -->
+        <div class="main-wrapper wrapper bg-soft-primary image-wrapper bg-image bg-full">
         <!-- ============================================================== -->
         <!-- Preloader - style you can find in spinners.css -->
         <!-- ============================================================== -->
@@ -39,20 +78,20 @@
         <!-- ============================================================== -->
         <!-- Login box.scss -->
         <!-- ============================================================== -->
-        <div class="auth-wrapper d-flex no-block justify-content-center align-items-center bg-dark" style="padding-top: 15%; padding-bottom: 15%;">
-            <div class="auth-box bg-dark border-top border-secondary">
+        <div class="auth-wrapper d-flex no-block justify-content-center align-items-center" style="padding-top: 15%; padding-bottom: 15%;">
+            <div class="auth-box  border-secondary">
                 <div id="loginform">
                     <div class="text-center pt-3 pb-3">
-                        <span class="db"><img src="/resources/admin/assets/images/logo.png" alt="logo" /></span>
+                        <span class="db"><img src="/resources/assets/img/logo-1.png" alt="logo" /></span>
                     </div>
-                    <h4>Administrator Login</h4>
+                    <h4 style="color: #0089c2; text-align: center;">Administrator Login</h4>
                     <% if ( request.getAttribute("message") != null) { %>
-						<h4 class="mt-0 header-title" style="color: red;">${message}</h4>
+						<span class="mt-0 header-title" style="color: #f33e3e;">${message}</span>
 					<% } %>
 					<% if ( request.getAttribute("error") != null) { %>
-						<h4 class="mt-0 header-title" style="color: red;">${error}</h4>
+						<span class="mt-0 header-title" style="color: #f33e3e;">${error}</span>
 					<% } %>
-				
+					
                     <form action="/admin/login" class="form-horizontal mt-3" id="loginform" method="POST" onsubmit="return validateForm()">
                     <!-- Form -->
                         <div class="row pb-4">
@@ -106,6 +145,7 @@
     <!-- ============================================================== -->
     <!-- All Required js -->
     <!-- ============================================================== -->
+    
     <script src="/resources/admin/assets/libs/jquery/dist/jquery.min.js"></script>
     <!-- Bootstrap tether Core JavaScript -->
     <script src="/resources/admin/assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
@@ -113,21 +153,36 @@
     <!-- This page plugin js -->
     <!-- ============================================================== -->
     <script>
+	    $( document ).ready(function() {
+	        if(localStorage.getItem('username') != "" && localStorage.getItem('username') != null){
+	        	$(".auth-wrapper").hide();
+	        	window.location.replace("/admin/services");
+	        }else{
+	        	localStorage.setItem('username', $("#username").text());
+	        	localStorage.setItem('role', $("#role").text());
+	        	if(localStorage.getItem('username') != "" && localStorage.getItem('username') != null){
+	        		$(".auth-wrapper").hide();
+	        		window.location.replace("/admin/services");
+		        }
+	        }
+	        	
+	    });
 
-    $(".preloader").fadeOut();
-    // ============================================================== 
-    // Login and Recover Password 
-    // ============================================================== 
-    $('#to-recover').on("click", function() {
-        $("#loginform").slideUp();
-        $("#recoverform").fadeIn();
-    });
-    $('#to-login').click(function(){
-        
-        $("#recoverform").hide();
-        $("#loginform").fadeIn();
-    });
+	    $(".preloader").fadeOut();
+	    // ============================================================== 
+	    // Login and Recover Password 
+	    // ============================================================== 
+	    $('#to-recover').on("click", function() {
+	        $("#loginform").slideUp();
+	        $("#recoverform").fadeIn();
+	    });
+	    $('#to-login').click(function(){
+	        
+	        $("#recoverform").hide();
+	        $("#loginform").fadeIn();
+	    });
     </script>
+    
     
     <script>
 		function validateForm() {
