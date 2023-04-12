@@ -1,14 +1,21 @@
 package com.legalpillers.services;
 
 import java.sql.Timestamp;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
-import com.legalpillers.model.ServiceOptions;
+import com.legalpillers.model.ServiceRequestData;
 import com.legalpillers.model.ServiceRequests;
 import com.legalpillers.model.Services;
 import com.legalpillers.pagination.Direction;
@@ -19,7 +26,7 @@ import com.legalpillers.repository.ServicesRepository;
 
 @Service
 public class ServiceRequestsService {
-
+	final Logger logger = LoggerFactory.getLogger(ServiceRequestsService.class);
 	@Autowired
 	private ServiceRequestsRepository serviceRequestsRepository;
 
@@ -34,6 +41,25 @@ public class ServiceRequestsService {
 		return serviceRequestsRepository.findByName(name);
 	}
 
+	public List<ServiceRequestData> getAllServiceRequest(){
+		long i = 1;
+		List<ServiceRequestData> listOfRecords = new ArrayList<>();
+		List<ServiceRequests> listOfServiceRequests = serviceRequestsRepository.findAll();
+
+		for (Iterator iterator = listOfServiceRequests.iterator(); iterator.hasNext();) {
+			ServiceRequests serviceRequests = (ServiceRequests) iterator.next();
+			ServiceRequestData serviceRequestData = new ServiceRequestData();
+			serviceRequestData.setId(i);
+			serviceRequestData.setName(serviceRequests.getName());
+			serviceRequestData.setEmail(serviceRequests.getEmail());
+			serviceRequestData.setMobile(serviceRequests.getMobile());
+			serviceRequestData.setServiceName(serviceRequests.getService().getName());
+			serviceRequestData.setCreationDate(serviceRequests.getCreationDate());
+			serviceRequestData.setUpdationDate(serviceRequests.getUpdationDate());
+			listOfRecords.add(serviceRequestData);
+		}
+		return listOfRecords;
+	}
 	public Page<ServiceRequests> getAllServicesPagination(TableRequest pagingRequest) {
 
 		String sortColumn = "creationDate";

@@ -11,14 +11,13 @@
   <link rel="shortcut icon" href="/resources/assets/img/favicon.png">
   <link rel="stylesheet" href="/resources/assets/css/plugins.css">
   <link rel="stylesheet" href="/resources/assets/css/style.css">
-  	<script>
+  <script>
 		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 		})(window,document,'script','dataLayer','GTM-MCMX8RW');
-	</script>
-  	
+ </script>
 </head>
 
 <body>
@@ -82,7 +81,7 @@
         <div class="col-md-4 col-lg-3">
           <div class="widget">
             <img class="mb-4" src="/resources/assets/img/logo-light.png" srcset="/resources/assets/img/logo-light@2x.png 2x" alt="" />
-            <p class="mb-4">'ï¿½ 2021 Sandbox. <br class="d-none d-lg-block" />All rights reserved.</p>
+            <p class="mb-4">'© 2021 Sandbox. <br class="d-none d-lg-block" />All rights reserved.</p>
             <nav class="nav social social-white">
               <a href="#"><i class="uil uil-twitter"></i></a>
               <a href="#"><i class="uil uil-facebook-f"></i></a>

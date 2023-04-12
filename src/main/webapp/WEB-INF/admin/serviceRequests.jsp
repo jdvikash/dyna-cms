@@ -148,7 +148,7 @@
             <!-- ============================================================== -->
             <footer class="footer text-center">
                 All Rights Reserved by Legalpillers. Designed and Developed by <a
-                    href="https://www.wrappixel.com">Legalpillers</a>.
+                    href="https://www.legalpillers.com/">Legalpillers</a>.
             </footer>
             <!-- ============================================================== -->
             <!-- End footer -->
@@ -183,7 +183,17 @@
 	<script src="/resources/moment/moment-timezone-with-data.min.js"></script>
     
     <script>
-		 function showDeleteAlert(id){
+	    $( document ).ready(function() {
+	    	if(localStorage.getItem('username') == null  || localStorage.getItem('username') == ""){
+	    		$("#main-wrapper").hide();
+	        	window.location.replace("/admin/");
+	        }	
+	    	if(localStorage.getItem('role') != 0){
+	    		$(".service-req").hide();
+	    		window.location.replace("/admin/services");
+	        }
+	    });
+		function showDeleteAlert(id){
 				// swal("hello..."+url);
 				 swal({
 					 title:"Are you sure to disable ?",

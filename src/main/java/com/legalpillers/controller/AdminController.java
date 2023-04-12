@@ -36,18 +36,6 @@ public class AdminController {
 
 	@GetMapping("/")
 	public String viewIndex(HttpServletRequest request, Model model) {
-		try {
-			if ("GET".equalsIgnoreCase(request.getMethod())) {
-				if (notLoggedIn(request)) {
-					return "admin/login";
-				} else {
-					return "redirect:/admin/services";
-				}
-			}
-		} catch (Exception e) {
-			e.printStackTrace();
-			model.addAttribute("message", e.getMessage());
-		}
 		return "admin/login";
 	}
 
@@ -82,54 +70,21 @@ public class AdminController {
 		String message = "";
 		try {
 
-//		if (!configurationService.licenseActivated()) {
-//			return "index";
-//		}
-
-			if ("GET".equalsIgnoreCase(request.getMethod())) {
-				if (notLoggedIn(request))
-					return "admin/login";
-				else {
-					return "redirect:/admin/services";
-				}
-			}
-
 			String userName = request.getParameter("username");
 			String password = request.getParameter("password");
-//			password = DigestUtils.md5Hex(password);
-
 			Admin user = adminService.loginAdmin(userName, password);
 
 			if (user != null) {
-//			request.getSession().setAttribute("admin", user.getId() == 1 ? "admin" : "");
-				request.getSession().setAttribute("USERNAME", user.getUsername());
-				// request.getSession().setAttribute("USERID", user.getId());
-
-//			if (user.getModules() != null) {
-//				String[] modules = new String[user.getModules().size()];
-//
-//				int index = 0;
-//				for (Modules module : user.getModules()) {
-//					modules[index] = String.valueOf(module.getId());
-//					index++;
-//				}
-//
-//				request.getSession().setAttribute("modules", modules);
-//			}
-
-//			if (user.getModules() != null) {
-//
-//				List<String> modules = new ArrayList<String>(user.getModules().size());
-//				for (Modules module : user.getModules()) {
-//					modules.add(String.valueOf(module.getId()));
-//				}
-//				request.getSession().setAttribute("modules", modules);
-//			}
-
-				return "redirect:/admin/services";
-			} else
+				System.out.println(user.getUsername()+" Authenticated successfully");
+				request.setAttribute("username", user.getUsername());
+				request.setAttribute("role_type", user.getAdminType());
+				return "admin/login";
+			} else {
+				System.out.print(userName+" Authentication failed");
+				request.setAttribute("username", "");
+				request.setAttribute("role_type", -1);
 				message = "Invalid Username or Password Provided.";
-
+			}	
 		} catch (Exception e) {
 			e.printStackTrace();
 			message = e.getMessage();
@@ -137,13 +92,6 @@ public class AdminController {
 
 		m.addAttribute("error", message);
 		return "admin/login";
-	}
-
-	public static boolean notLoggedIn(HttpServletRequest request) {
-		if (request.getSession(false) != null && (request.getSession(false).getAttribute("USERID")) != null) {
-			return false;
-		}
-		return true;
 	}
 
 	@RequestMapping(value = "/logout")
@@ -159,7 +107,6 @@ public class AdminController {
 	
 	@GetMapping("/serviceRequests")
 	public String viewServiceRequests(Model model) {
-		// model.addAttribute("books", bookService.getBooks());
 		return "admin/serviceRequests";
 	}
 	

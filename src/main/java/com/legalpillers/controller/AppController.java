@@ -53,7 +53,11 @@ public class AppController {
 	public String viewAboutUs() {
 		return "aboutus";
 	}
-
+	
+	@GetMapping("/terms-and-conditions")
+	public String viewTermsAndCondtions() {
+		return "terms-and-condition";
+	}
 	@GetMapping("/contact-us")
 	public String viewContactUs() {
 		return "contactus";

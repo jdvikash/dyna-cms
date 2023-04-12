@@ -90,11 +90,13 @@
       <hr class="mt-10 mt-md-8 mb-5" style="height: 2px"/>
       
     <div class="d-md-flex align-items-center justify-content-between text-center mb-4">
-      <small class="mb-2 mb-lg-0">By continuing this page you are giving your consent that you agree with our terms and conditions, privacy policy, refund policy. Kindly note that we are an online portal which is providing access to reliable professionals rendering services. All kinds of information mentioned over the website is only for information purposes. It shall not be considered as consultation.</small>
+      <small class="mb-2 mb-lg-0">By continuing this page you are giving your consent that you agree with our 
+      <a target="_blank" href="/terms-and-conditions" style=" text-decoration: underline; color: blue; "> terms and conditions, privacy policy, refund policy</a>. 
+      Kindly note that we are an online portal which is providing access to reliable professionals rendering services. All kinds of information mentioned over the website is only for information purposes. It shall not be considered as consultation.</small>
       <!-- /.social -->
     </div>
       <!-- <p class="d-flex justify-content-center">COPYRIGHT © 2022 LEGALPILLERS. ALL RIGHTS RESERVED.</p> -->
-      <p class="d-flex justify-content-center">Copyright &copy; 2022 legalpillers. All Rights Reserved.</p>
+      <p class="d-flex justify-content-center">Copyright &copy; 2022 Legalpillers. All Rights Reserved.</p>
     </div>
     </div>
 
