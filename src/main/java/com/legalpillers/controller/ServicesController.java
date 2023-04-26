@@ -63,7 +63,8 @@ public class ServicesController {
 	public String getByServiceName(@PathVariable(value = "name") String name, Model m) {
 
 		String responsePage = "service/service";
-
+		logger.info("name: "+name);
+		
 		try {
 			Services service = servicesService.findByName(name.toLowerCase());
 			if (service != null) {
@@ -161,6 +162,9 @@ public class ServicesController {
 				}
 				if (service.getName().equals("audit-services")) {
 					responsePage = "services/audit-services";
+				}
+				if (service.getName().equals("TDS-return-efiling-portal")) {
+					responsePage = "services/tds-return-efiling-portal";
 				}
 
 				if (responsePage.equalsIgnoreCase("service/service")) {
