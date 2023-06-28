@@ -6,10 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <!-- Tell the browser to be responsive to screen width -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="wrappixel, admin dashboard, html css dashboard, web dashboard, bootstrap 5 admin, bootstrap 5, css3 dashboard, bootstrap 5 dashboard, Matrix lite admin bootstrap 5 dashboard, frontend, responsive bootstrap 5 admin template, Matrix admin lite design, Matrix admin lite dashboard bootstrap 5 dashboard template">
-    <meta name="description" content="Matrix Admin Lite Free Version is powerful and clean admin dashboard template, inpired from Bootstrap Framework">
-    <meta name="robots" content="noindex,nofollow">
-    <title>Legalpillers - Admin Panel</title>
+    <title>Legalpillers - Services</title>
     <!-- Favicon icon -->
     <link rel="icon" type="image/png" sizes="16x16" href="/resources/admin/assets/images/favicon.png">
     
@@ -83,8 +80,12 @@
                                     <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button> ${error} </div> 
 								<% } %>
                                 
-                                <a href="/services/add" class="btn btn-primary">Add</a>
+                                <a href="/services/add" class="btn btn-primary">Add new page/service</a>
+                                <button onclick="return showAlertBackup();"class="btn btn-primary" 
+                                	title="It will take database backup and share with given email">Take a backup
+                                </button>
                                 
+                                <br/><span style="font-weight: bold;color: black;" id="back-up-status"></span>
                                 <hr>
                                 
                                 <div class="table-responsive">
@@ -95,6 +96,7 @@
                                                 <th>Name</th>
                                                 <th>Creation Date</th>
                                                 <th>Active</th>
+                                                <th>Page Type</th>
                                                 <th>Action</th>
                                             </tr>
                                         </thead>
@@ -107,6 +109,7 @@
                                                 <th>Name</th>
                                                 <th>Creation Date</th>
                                                 <th>Active</th>
+                                                <th>Page Type</th>
                                                 <th>Action</th>
                                             </tr>
                                         </tfoot>
@@ -232,19 +235,49 @@
 						return meta.row + meta.settings._iDisplayStart + 1;
 					}
 	           	},
-	           	{"data": "name"},
+	           	/* {"data": "name"}, */
+	           	{"data": "name", "sorting" : false,
+	           		"render": function (data, type, full, meta) {
+	           			return '<a target="_blank" href="/services/'+ full.name+'">'+full.name+'</a>';
+	           		}
+	           	},
 	           	{"data": "creationDate",
 	           		"render": function (data, type, full, meta) {
 	        			return moment.tz(data, timezone).format("YYYY-MM-DD HH:mm:ss");
 	           		}
 	           	},
 	        	{"data": "active"},
+	        	{"data": "typeOfPage"},
 	            {"data": "action", "sorting" : false,
 	           		"render": function (data, type, full, meta) {
-	        			return '<a href="/services/edit/'+ full.id +'" data-toggle="tooltip" data-placement="top" title="Edit"><i class="fas fa-pencil-alt w-30px mt-1"></i></a> <a href="#!" onclick="return showAlertDelete();" data-toggle="tooltip" data-placement="top" title="Delete"><i class="fas fa-trash-alt w-30px mt-1"></i></a>';
+	           			if (full.typeOfPage.indexOf("dynamic")==0) {
+		        			return '<a href="/services/edit/'+ full.id +'">'+
+		        			'<i class="fas fa-pencil-alt w-30px mt-1"></i>Edit Service Page</a><br/>'+
+		        			'<a href="/services/editServiceOption/'+ full.id +'">'+
+		        			'<i class="fas fa-pencil-alt w-30px mt-1"></i>Edit Service Options/Content</a> '
+	           			}else{
+	           				return 'N/A';
+	           			}
 	           		}
-	           	},
-	            /*{"data": "alarmDate",
+	           	}
+	        	
+	            /*
+	            {"data": "action", "sorting" : false,
+	           		"render": function (data, type, full, meta) {
+	           			if (full.typeOfPage.indexOf("dynamic")==0) {
+		        			return '<a href="#!" onclick="return showAlertDelete('+ full.id +');">'+
+		        			'<i class="fas fa-trash-alt w-30px mt-1"></i>Delete Page</a><br/>'+
+		        			'<a href="/services/edit/'+ full.id +'">'+
+		        			'<i class="fas fa-pencil-alt w-30px mt-1"></i>Edit Page</a><br/>'+
+		        			'<a href="/services/edit/'+ full.id +'">'+
+		        			'<i class="fas fa-pencil-alt w-30px mt-1"></i>Edit Service Options/Content</a> '
+	           			}else{
+	           				return 'N/A';
+	           			}
+	           		}
+	           	}
+	            
+	            {"data": "alarmDate",
 	           		"render": function (data, type, full, meta) {
 	        			return moment.tz(data, timezone).format("YYYY-MM-DD HH:mm:ss");
 	           		}
@@ -254,7 +287,24 @@
 		   }); 
 		}
 		
-		function showAlertDelete() {
+		function showAlertBackup() {
+			Swal.fire({
+				title:"Do you want to take Database backup?",
+				text: "It will help you to restore your system in future",
+				icon: 'warning',
+	  		 	showCancelButton:!0,
+	  		 	confirmButtonColor:"#3085d6",
+	  		 	confirmButtonText:"Yes!!",
+	  		}).then((result) => {
+			  		if (result.isConfirmed) {
+		  		 		$.ajax({url: "/api/db-backup", success: function(result){
+		  		 		    $("#back-up-status").html(result);
+		  		 		}});
+			  		}
+	  		});
+		}
+		
+		function showAlertDelete(id) {
 			Swal.fire({
 				title:"Do you want to delete?",
 				text: "You won't be able to revert this!",
@@ -265,7 +315,7 @@
 	  		 	//closeOnConfirm:!1
 	  		}).then((result) => {
 			  		if (result.isConfirmed) {
-	  		 		var url="/admin/logout";
+	  		 		var url="/admin/deletePage/"+id;
 	  		 		window.location = url;
 			  		}
 	  		});

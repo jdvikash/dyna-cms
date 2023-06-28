@@ -249,7 +249,7 @@
 
             <!-- <span class="rotator-fade text-primary">easy usage,fast transactions,secure payments</span> -->
 
-			<p class="rotator-zoom text-primary font-weight-bold" style="font-size: 1.1rem;">Call for Free Consultation- <mark><b>8871379769</b></mark>.</p>		
+			<p class="rotator-zoom text-primary font-weight-bold" style="font-size: 1.1rem;">Call for Consultation- <mark><b>8871379769</b></mark>.</p>		
            <!--  <div class="d-flex justify-content-center justify-content-lg-start" data-cues="slideInDown" data-group="page-title-buttons" data-delay="900">
               <span><a href="#" class="btn btn-lg btn-primary rounded-pill me-2">Explore Now</a></span>
               <span><a href="#" class="btn btn-lg btn-outline-primary rounded-pill">Free Trial</a></span>

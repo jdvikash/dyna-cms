@@ -1,19 +1,13 @@
 package com.legalpillers.controller;
 
-import java.io.IOException;
-
-import org.apache.commons.io.IOUtils;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.core.io.ResourceLoader;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.ResponseBody;
 
+import com.legalpillers.model.Services;
 import com.legalpillers.repository.ServicesRepository;
-import com.legalpillers.services.ServicesService;
 
 @Controller
 public class AppController {
@@ -50,7 +44,11 @@ public class AppController {
 	}
 
 	@GetMapping("/about-us")
-	public String viewAboutUs() {
+	public String viewAboutUs(Model m) {
+		Services service = new Services();
+		service.setName("About Us");
+		service.setDescription("About Us");
+		m.addAttribute("service", service);
 		return "aboutus";
 	}
 	
@@ -59,7 +57,11 @@ public class AppController {
 		return "terms-and-condition";
 	}
 	@GetMapping("/contact-us")
-	public String viewContactUs() {
+	public String viewContactUs(Model m) {
+		Services service = new Services();
+		service.setName("Contact Us");
+		service.setDescription("Contact Us");
+		m.addAttribute("service", service);
 		return "contactus";
 	}
 	

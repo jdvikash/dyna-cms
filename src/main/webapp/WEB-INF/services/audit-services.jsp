@@ -621,7 +621,7 @@ Note- These are some basic limits which are subject to conditions prescribed und
 				                    <a href="https://www.facebook.com/pillers.legal/"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!"><i class="uil uil-youtube"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660"><i class="uil uil-youtube"></i></a>
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->
@@ -754,7 +754,7 @@ Note- These are some basic limits which are subject to conditions prescribed und
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

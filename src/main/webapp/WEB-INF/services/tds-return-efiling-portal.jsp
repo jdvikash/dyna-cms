@@ -8,10 +8,11 @@
   <meta charset="ISO-8859-1">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Income Tax Returns (ITR) efiling 2019 2020 - E-filing of Income Tax Returns online. E-filing is submitting your income tax returns online | ITR Due Date Extended">
+  <meta name="title" content="TDS Return Filing, Registration, Form & e-Filing - Due Date & Payment Details">
+  <meta name="description" content="File TDS Return online with ease. Get all information about TDS Return filing, registration, forms, and e-filing. Know TDS return due date, payment due date, and extended due dates. Stay updated with the latest TDS return filing due date.">
   
   <meta name="author" content="elemis">
-  <title>TDS Return eFiling Portal | File Online TDS Return</title>
+  <title>TDS Return Filing, Registration, Form & e-Filing - Due Date & Payment Details</title>
   <jsp:include page="header-links.jsp" />
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
@@ -37,53 +38,52 @@
 		}
 	</style>
 	
-	<script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "How to file income tax return online?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "One can file the efiling income tax by Registering on the portal of Legal Pillers. Our Experts will completely guide you."
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is TDS e Filing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TDS is a system that was implemented with the goal of collecting income taxes at the source of income generation, as the name implies. If a payment surpasses a certain threshold limit, any individual or company is needed by the Income Tax Act to deduct income tax at the prescribed rate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the types of TDS return forms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Forms 24Q, 26Q, 27Q, 27EQ, and 27D are all income tax return forms that must be submitted to the IRS to declare Tax Deducted at Source (TDS). Each one works slightly differently, but they are all related to income tax. Our tax lawyers or colleagues have frequently asked us to complete these forms on time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I file a TDS return myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, an individual can file a return on their own, but there are some details engaged in TDS e filing that are better understood by a field expert, such as a Chartered accountant, company secretary, or income tax consultant."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How to check e-filing TDS return status?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check your TDS e filing return status online just Clicking on https://www.TDScpc.gov.in/app/tapn/TDStcscredit.xhtml. Mention PAN & TAN details, for more assistance, connect with Legalpillers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the penalty for non-filing or late filing of TDS return filing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you fail to file your TDS returns by the deadline, you will be charged a late filing fee of Rs. 200 per day. Every day after the due date until the date your return is filed, a fee will be charged. The highest fees you'll have to pay, nevertheless, will be limited to the TDS amount."
+      }
     }
-  },{
-    "@type": "Question",
-    "name": "What is the last date for filing ITR for AY 2019-20?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The last date of filing Income Tax Return is 30th November."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is ITR due date extended?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, Government has decided to extendtax return to November 30, 2020."
-    }
-  },{
-    "@type": "Question",
-    "name": "Can I file my ITR myself?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, you can file your ITR Return on your own, as there are 2 ways to file ITR return one is to download the applicable IT form, and the fill the form save it and then upload and the other option is to file the Return Online."
-    }
-  },{
-    "@type": "Question",
-    "name": "How can I check my ITR?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Login to e-Filing Portal www.incometaxindiaefiling.gov.in Then afterwards go to My Account menu Click View e-Filed Returns / Forms and Select the applicable option from the dropdown and click 'Submit' to view the details of the e-Filed Return/Forms."
-    }
-  },{
-    "@type": "Question",
-    "name": "Is it compulsory to file ITR?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, it is compulsory to file the ITR and if you didn't do the same it will attract penalty and also will hamper your chances of getting the loan, or a visa for travel purposes or property registration."
-    }
-  }]
+  ]
 }
 </script>
 
@@ -91,26 +91,22 @@
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "HOW TO FILE INCOME TAX RETURN AY 2019-20?",
-  "description": "One can file the efiling income tax by Registering on the portal of Legal Pillers. Our Experts will completely guide you.",
-  "thumbnailUrl": "https://blog.legalpillers.com/wp-content/uploads/2020/04/ca-services.jpg",
-  "uploadDate": "2019-03-20",
-  "duration": "PT1M53S",  
-  "publisher": {
-    "@type": "Organization",
-    "name": "LegalPillers",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "/wp-content/uploads/2020/05/logo-1.png",
-      "width": 3,
-      "height": 2
-    }
-  },
-  "contentUrl": "/services/income-tax-return/",
-  "embedUrl": "https://youtu.be/lydgZdJxWyE"
+  "name": "TDS Return Filing Online | How to File TDS Return Online | TDS Quarterly Return Filing",
+  "description": "File TDS Return online with ease. Get all information about TDS Return filing, registration, forms, and e-filing. Know TDS return due date, payment due date, and extended due dates. Stay updated with the latest TDS return filing due date.",
+  "thumbnailUrl": "https://www.legalpillers.com/resources/assets/img/photos/Slider_Image.png",
+  "uploadDate": "2023-04-04",
+  "duration": "PT1M49S",
+  "contentUrl": "https://www.legalpillers.com/services/TDS-return-efiling-portal/",
+  "embedUrl": "https://youtu.be/lydgZdJxWyE",
+  "potentialAction": {
+    "@type": "SeekToAction",
+    "target": "https://www.legalpillers.com/services/TDS-return-efiling-portal/={seek_to_second_number}",
+    "startOffset-input": "required name=seek_to_second_number"
+  }
 }
 </script>
-</script>
+
+
 <script type="application/ld+json">
     {
     "@context":"http://schema.org",
@@ -127,7 +123,7 @@
     "worstRating":"0.5"}
     }
     </script>
-	
+
 </head>
 
 <body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
@@ -221,8 +217,8 @@
 			            <div class="card">
 			              <div class="card-body" style="padding: 1rem 1rem;">
 			                <p>
-			                <a href="incometaxindia.gov.in" title="Tax Deduction at Source">TDS</a> stands for Tax Deduction Source, and it is a method of collecting income tax in India. The Income Tax Act, 1961 governs the tax deduction process. 
-			                The <a href="incometaxindia.gov.in" title="Central Board of Direct Tax">Central Board of Direct Tax</a> is in charge of this process. The person who deducts the tax is referred to as the deductor, 
+			                <a target="_blank" href="https://www.incometax.gov.in/iec/foportal/" title="Tax Deduction at Source">TDS</a> stands for Tax Deduction Source, and it is a method of collecting income tax in India. The Income Tax Act, 1961 governs the tax deduction process. 
+			                The <a target="_blank" href="https://incometaxindia.gov.in/Pages/default.aspx" title="Central Board of Direct Tax">Central Board of Direct Tax</a> is in charge of this process. The person who deducts the tax is referred to as the deductor, 
 			                and the person whose tax is being deducted is referred to as the dedicate. 
 			                The net amount (after TDS) is given to the income received in the form of cash, check, or credit in the payee's account.
 			                </p>
@@ -538,7 +534,7 @@
 					                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 					                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 					                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-					                    <a href="#!" target="_blank"><i class="uil uil-youtube"></i></a>
+					                    <a href="https://www.youtube.com/@legalpillers660" target="_blank"><i class="uil uil-youtube"></i></a>
 					                  </nav>
 					                  <!-- /.social -->
 					                  <!-- <hr /> -->
@@ -592,7 +588,7 @@
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

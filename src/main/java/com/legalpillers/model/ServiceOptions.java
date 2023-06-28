@@ -35,9 +35,31 @@ public class ServiceOptions {
 	@Column(name = "active", columnDefinition = "boolean default true")
 	private Boolean active;
 	
+	@Column(name = "service_option_name", columnDefinition = "varchar(200) default ''")
+	private String serviceOptionContentTitle;
+	
+	@Column(name = "service_option_content", columnDefinition = "TEXT")
+	private String serviceOptionContent;
+	
 	@ManyToOne
 	@JoinColumn(name = "service_id")
 	private Services service;
+
+	public String getServiceOptionContentTitle() {
+		return serviceOptionContentTitle;
+	}
+
+	public void setServiceOptionContentTitle(String serviceOptionContentTitle) {
+		this.serviceOptionContentTitle = serviceOptionContentTitle;
+	}
+
+	public String getServiceOptionContent() {
+		return serviceOptionContent;
+	}
+
+	public void setServiceOptionContent(String serviceOptionContent) {
+		this.serviceOptionContent = serviceOptionContent;
+	}
 
 	public Long getId() {
 		return id;

@@ -5,6 +5,8 @@ import java.util.List;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -17,14 +19,22 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 import com.legalpillers.model.Admin;
 import com.legalpillers.model.ServiceOptions;
 import com.legalpillers.model.Services;
+import com.legalpillers.repository.ServiceRequestsRepository;
+import com.legalpillers.repository.ServicesRepository;
 import com.legalpillers.services.AdminService;
 import com.legalpillers.services.ServiceOptionsService;
+import com.legalpillers.services.ServiceRequestsService;
 import com.legalpillers.services.ServicesService;
 
 @Controller
 @RequestMapping("/admin")
 public class AdminController {
-
+	
+	final Logger logger = LoggerFactory.getLogger(AdminController.class);
+	
+	@Autowired
+	private ServiceRequestsRepository serviceRequestsRepository;
+	
 	@Autowired
 	private ServicesService servicesService;
 
@@ -119,5 +129,31 @@ public class AdminController {
 	public String contactUsMessages() {
 		return "admin/contactUsMessages";
 	}
-
+	
+	@GetMapping("/addservices")
+	public String addNewServices(Model model) {
+		return "admin/serviceAdd";
+	}
+	
+	
+	@GetMapping("/deleteServiceRequest/{entryId}")
+	public String deleteServiceRequest(@PathVariable(value = "entryId") long entryId) {
+		logger.info("Deleting record "+entryId);
+		serviceRequestsRepository.deleteById(entryId);
+		logger.info("Record ["+entryId+"] deleted successfully");
+		return "admin/serviceRequests";
+	}
+	
+	@Autowired
+	private ServicesRepository serviceRepository;
+	
+	//TODO: NOT IN USE,NEED TO DELETE ENTRY FROM SERVICE OPTION FIRST
+	@GetMapping("/deletePage/{entryId}")
+	public String deletePage(@PathVariable(value = "entryId") long entryId) {
+		logger.info("Deleting page record "+entryId);
+		serviceRepository.deleteById(entryId);
+		logger.info("Record page ["+entryId+"] deleted successfully");
+		return "admin/services";
+	}
+	
 }

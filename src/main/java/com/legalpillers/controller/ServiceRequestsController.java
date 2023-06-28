@@ -2,6 +2,8 @@ package com.legalpillers.controller;
 
 import java.util.List;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
@@ -26,6 +28,7 @@ import com.legalpillers.services.ServicesService;
 @RequestMapping("/serviceRequests")
 public class ServiceRequestsController {
 
+	final Logger logger = LoggerFactory.getLogger(ServiceRequestsController.class);
 	@Autowired
 	private ServicesService servicesService;
 
@@ -39,7 +42,7 @@ public class ServiceRequestsController {
 	public String getByServiceName(@PathVariable(value = "name") String name, Model m) {
 
 		String responsePage = "service/service";
-
+		logger.info("name: "+name);
 		try {
 			Services service = servicesService.findByName(name.toLowerCase());
 			if (service != null) {
@@ -171,7 +174,7 @@ public class ServiceRequestsController {
 	public String save(ServiceOptions request, Model m) {
 		try {
 
-			Services savedService = servicesService.save(request);
+			Services savedService = servicesService.save(request,null);
 			if (savedService != null) {
 				m.addAttribute("message", "Saved Successfully!");
 				return "admin/services";

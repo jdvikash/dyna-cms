@@ -399,7 +399,7 @@ For more details log into our website LegalPillers."
 		                <li><a class="nav-link scroll" href="#snippet-10">City Page Section</a></li> -->
 		                <!-- <hr> -->
 		                <c:forEach var="item" items="${ serviceOptions }" varStatus="status">
-		                	<li class="mb-1"><a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" style="display: block; text-align: left;">${item.name }</a></li>
+		                	<li class="mb-1"><a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" style="display: block; text-align: left; white-space: normal;">${item.name }</a></li>
 		                	<%-- <li><a class="nav-link scroll" href="#snippet-${status.count}">${item.name }</a></li> --%>
 		                </c:forEach>
 		              </ul>
@@ -1060,7 +1060,7 @@ For more details log into our website LegalPillers."
 				                    <a href="https://www.facebook.com/pillers.legal/"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!"><i class="uil uil-youtube"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660"><i class="uil uil-youtube"></i></a>
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->

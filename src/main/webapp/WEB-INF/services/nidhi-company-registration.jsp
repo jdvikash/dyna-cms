@@ -273,7 +273,7 @@ Creation of Digital Signature
 		                <li><a class="nav-link scroll" href="#snippet-10">City Page Section</a></li> -->
 		                <!-- <hr> -->
 		                <c:forEach var="item" items="${ serviceOptions }" varStatus="status">
-		                	<li class="mb-1"><a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" style="display: block; text-align: left;">${item.name }</a></li>
+		                	<li class="mb-1"><a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" style="display: block; text-align: left; white-space: normal;">${item.name }</a></li>
 		                	<%-- <li><a class="nav-link scroll" href="#snippet-${status.count}">${item.name }</a></li> --%>
 		                </c:forEach>
 		              </ul>
@@ -637,7 +637,7 @@ Creation of Digital Signature
 				                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!" target="_blank"><i class="uil uil-youtube"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660" target="_blank"><i class="uil uil-youtube"></i></a>  
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->
@@ -868,36 +868,8 @@ Creation of Digital Signature
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<%-- <jsp:include page="online_company_registration_cities.jsp" /> --%>
 		
-		<section class="wrapper bg-white wrapper-border">
-		  <div class="container py-14 py-md-16">
-		    <h4 class="text-center mb-8 display-4">Choose Your City</h4>
-		    <div class="carousel owl-carousel mb-0" data-margin="30" data-loop="true" data-dots="true" data-autoplay="false" data-nav="true" data-autoplay-timeout="3000" data-responsive='{"0":{"items": "1"}, "768":{"items": "7"}}'>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-ahmedabad" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Ahmedabad</a></div> --%>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-bangalore" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Bangalore</a></div>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-bhubaneswar" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Bhubaneswar</a></div> --%>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-chennai" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Chennai</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-delhi" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Delhi</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-gurgaon" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Gurgaon</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-hyderabad" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Hyderabad</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-jaipur" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Jaipur</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-kolkata" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Kolkata</a></div>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-lucknow" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Lucknow</a></div> --%>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-mumbai" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Mumbai</a></div>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-nagpur" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Nagpur</a></div> --%>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-noida" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Noida</a></div>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-patna" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Patna</a></div> --%>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-pune" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Pune</a></div>
-		      <%-- <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-surat" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Surat</a></div>
-		      <div class="item px-5" style="text-align: center;"><a href="/services/online-company-registration-in-thane" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Thane</a></div> --%>
-		    </div>
-		    <!-- /.owl-carousel -->
-		    
-		  </div>
-		  <!-- /.container -->
-		</section>
-		<!-- /section -->
+		
     
   </div>
   <!-- /.content-wrapper -->

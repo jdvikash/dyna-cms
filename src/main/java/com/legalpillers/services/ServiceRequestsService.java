@@ -2,10 +2,8 @@ package com.legalpillers.services;
 
 import java.sql.Timestamp;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Map;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -42,12 +40,15 @@ public class ServiceRequestsService {
 	}
 
 	public List<ServiceRequestData> getAllServiceRequest(){
+		logger.info("getAllServiceRequest called");
 		long i = 1;
 		List<ServiceRequestData> listOfRecords = new ArrayList<>();
 		List<ServiceRequests> listOfServiceRequests = serviceRequestsRepository.findAll();
 
 		for (Iterator iterator = listOfServiceRequests.iterator(); iterator.hasNext();) {
 			ServiceRequests serviceRequests = (ServiceRequests) iterator.next();
+			logger.info(serviceRequests.getEntryId()+" "+serviceRequests.getActive());
+			
 			ServiceRequestData serviceRequestData = new ServiceRequestData();
 			serviceRequestData.setId(i);
 			serviceRequestData.setName(serviceRequests.getName());

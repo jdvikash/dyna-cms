@@ -1,8 +1,14 @@
 package com.legalpillers.controller;
 
+import java.sql.Timestamp;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
+import java.util.Arrays;
 import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import javax.servlet.http.HttpServletRequest;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,6 +37,7 @@ import com.legalpillers.model.ServiceRequests;
 import com.legalpillers.model.Services;
 import com.legalpillers.pagination.Page;
 import com.legalpillers.pagination.TableRequest;
+import com.legalpillers.repository.ServiceOptionsRepository;
 import com.legalpillers.services.ContactUsPageQueryService;
 import com.legalpillers.services.HomePageQueryService;
 import com.legalpillers.services.ServiceOptionsService;
@@ -43,6 +50,9 @@ public class ServicesController {
 	private final String CMS_SERVICE_URL = "https://www.legalpillers.in/new-lead.php";
 	
 	final Logger logger = LoggerFactory.getLogger(ServicesController.class);
+	
+	@Autowired
+	CaptchaService captchaService;
 	
 	@Autowired
 	HomePageQueryService homePageQueryService;
@@ -58,6 +68,17 @@ public class ServicesController {
 
 	@Autowired
 	private ServiceOptionsService serviceOptionsService;
+	
+	public boolean isNameValid = false;
+	public boolean isEmailValid = false;
+	public boolean isPhoneNumberValid = false;
+	public boolean isValid = false;
+	public boolean isCpatchaValid = false;
+	
+	public String regex_name = "^[a-zA-Z ]+$";
+	public String regex_email = "^([_\\-\\.0-9a-zA-Z]+)@([_\\-\\.0-9a-zA-Z]+)\\.([a-zA-Z]){2,7}$";
+	public String regex_phone = "^(\\+91[\\-\\s]?)?[0]?(91)?[6789]\\d{9}$";
+	
 
 	@GetMapping(value = "/{name}")
 	public String getByServiceName(@PathVariable(value = "name") String name, Model m) {
@@ -67,7 +88,30 @@ public class ServicesController {
 		
 		try {
 			Services service = servicesService.findByName(name.toLowerCase());
-			if (service != null) {
+			
+			if(service != null && service.getTypeOfPage().equalsIgnoreCase("dynamic")) {
+				logger.info("Page is dynamic");
+				responsePage = "services/dynamic_service_template";
+				m.addAttribute("service", service);
+				
+				//listOf LeftItems
+				String stLeftItems = service.getLeftItems();
+				List<String> leftItems =  Arrays.asList(stLeftItems.split(";"));
+				
+				//listOf RightItems
+				String stRightItems = service.getRight_items();
+				List<String> rightItems =  Arrays.asList(stRightItems.split(";"));				
+				
+				m.addAttribute("leftItems", leftItems);
+				m.addAttribute("rightItems", rightItems);
+				
+				List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(name.toLowerCase());
+				if (serviceOptions != null) {
+					m.addAttribute("serviceOptions", serviceOptions);
+				}
+				
+				
+			}else if (service != null) {
 				List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(name.toLowerCase());
 				if (serviceOptions != null) {
 					m.addAttribute("serviceOptions", serviceOptions);
@@ -170,6 +214,8 @@ public class ServicesController {
 				if (responsePage.equalsIgnoreCase("service/service")) {
 					responsePage = "services/" + name;
 				}
+			}else {
+				responsePage = "services/error";
 			}
 			m.addAttribute("service", service);
 		} catch (Exception e) {
@@ -221,13 +267,85 @@ public class ServicesController {
 	}
 
 	@PostMapping("/save")
-	public String save(ServiceOptions request, Model m) {
+	public String save(ServiceOptions req,HttpServletRequest request, Model m) {
+		logger.info("save new service or page method called");
 		try {
 
-			Services savedService = servicesService.save(request);
+			Services savedService = servicesService.save(req,request);
+			if (savedService.getId() != null) {
+				m.addAttribute("message", "Saved Successfully!");
+				m.addAttribute("savedService", savedService);
+				
+				List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(savedService.getName().toLowerCase());
+				if (serviceOptions != null) {
+					m.addAttribute("serviceOptions", serviceOptions);
+				}
+				
+				return "admin/serviceAdd";
+			}else {
+				m.addAttribute("message", "Save Failed!");
+				m.addAttribute("reason", savedService.getName());
+				return "admin/serviceAdd";
+			}
+
+		} catch (Exception e) {
+			m.addAttribute("reason",e.getMessage());
+			logger.warn(e.getMessage());
+		}
+
+		m.addAttribute("message", "Save Failed!");
+		return "admin/serviceAdd";
+	}
+	
+	@PostMapping("/updateServiceOption")
+	public String updateServiceOption(HttpServletRequest request, Model m) {
+		logger.info("updating service option with serviceOptionId "+request.getParameter("serviceOptionId"));
+		try {
+			long id = Long.parseLong(request.getParameter("serviceOptionId"));
+			String serviceOptionName = request.getParameter("serviceOptionName");
+			String serviceOptionContentTitle = request.getParameter("serviceOptionContentTitle");
+			String serviceOptionContent = request.getParameter("serviceOptionContent");
+			
+			ServiceOptions serviceOption = serviceOptionsRepository.getById(id);
+			
+			Timestamp currentDT = new Timestamp(System.currentTimeMillis());
+			serviceOption.setActive(true);
+			serviceOption.setCreationDate(currentDT);
+			serviceOption.setUpdationDate(currentDT);
+			serviceOption.setName(serviceOptionName);
+			serviceOption.setServiceOptionContent(serviceOptionContent);
+			serviceOption.setServiceOptionContentTitle(serviceOptionContentTitle);
+			
+			serviceOptionsRepository.save(serviceOption);
+			logger.info("Successfully updated service option with serviceOptionId "+request.getParameter("serviceOptionId"));
+			m.addAttribute("message", "Saved Successfully!");
+			m.addAttribute("serviceOtionId", serviceOption.getId());
+			m.addAttribute("savedService", serviceOption.getService());
+			
+			List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(serviceOption.getService().getName().toLowerCase());
+			if (serviceOptions != null) {
+				m.addAttribute("serviceOptions", serviceOptions);
+			}
+			return "admin/editServiceOptions";
+
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		m.addAttribute("message", "Save Failed!");
+		return "admin/editServiceOptions";
+	}
+	
+	@PostMapping("/updateEdit")
+	public String updateEdit(HttpServletRequest request, Model m) {
+		logger.info("updating page with name "+request.getParameter("serviceName"));
+		try {
+			Services savedService = servicesService.update(null,request);
+			logger.info("Successfully page updated with name "+request.getParameter("serviceName"));
 			if (savedService != null) {
 				m.addAttribute("message", "Saved Successfully!");
-				return "admin/services";
+				m.addAttribute("savedService", savedService);
+				return "admin/serviceEdit";
 			}
 
 		} catch (Exception e) {
@@ -235,31 +353,184 @@ public class ServicesController {
 		}
 
 		m.addAttribute("message", "Save Failed!");
-		return "admin/serviceAdd";
+		return "admin/serviceEdit";
 	}
 
-	@GetMapping(value = "/edit/{id}")
-	public String editById(@PathVariable(value = "id") Long id, Model m) {
+	
+	@Autowired
+	ServiceOptionsRepository serviceOptionsRepository;
+	
+	@PostMapping("/addServiceOptions")
+	public String addServiceOptions(HttpServletRequest request, Model m) {
+		logger.info("addServiceOptions method called");
+		try {
+			Long serviceId = Long.parseLong(request.getParameter("serviceId"));
+			Services savedService = servicesService.findById(serviceId);
+			
+			String serviceOptionName = request.getParameter("serviceOptionName");
+			String serviceOptionContentTitle = request.getParameter("serviceOptionContentTitle");
+			String serviceOptionContent = request.getParameter("serviceOptionContent");
+			
+			ServiceOptions serviceOptions = new ServiceOptions();
+			Timestamp currentDT = new Timestamp(System.currentTimeMillis());
+			serviceOptions.setActive(true);
+			serviceOptions.setCreationDate(currentDT);
+			serviceOptions.setUpdationDate(currentDT);
+			serviceOptions.setName(serviceOptionName);
+			serviceOptions.setService(savedService);
+			serviceOptions.setDescription("");
+			serviceOptions.setServiceOptionContent(serviceOptionContent);
+			serviceOptions.setServiceOptionContentTitle(serviceOptionContentTitle);
+			
+			serviceOptionsRepository.save(serviceOptions);
+			
+			List<ServiceOptions> saveServiceOptions = serviceOptionsService.findByServiceName(savedService.getName().toLowerCase());
+			if (saveServiceOptions != null) {
+				m.addAttribute("saveServiceOptions", saveServiceOptions);
+			}
+			m.addAttribute("message", "Service option added successfully!");
+			m.addAttribute("savedService", savedService);
+			logger.info("serviceOption added successfully :"+serviceOptions);
+
+		} catch (Exception e) {
+			m.addAttribute("message", "Failed");
+			e.printStackTrace();
+		}
+		return "admin/serviceAdd";
+	}
+	
+	@PostMapping("/addAnotherServiceOption")
+	public String addAnotherServiceOption(HttpServletRequest request, Model m) {
+		logger.info("addAnotherServiceOption method called");
+		try {
+			Long serviceId = Long.parseLong(request.getParameter("serviceId"));
+			Services savedService = servicesService.findById(serviceId);
+			
+			String serviceOptionName = request.getParameter("serviceOptionName");
+			String serviceOptionContentTitle = request.getParameter("serviceOptionContentTitle");
+			String serviceOptionContent = request.getParameter("serviceOptionContent");
+			
+			ServiceOptions serviceOptions = new ServiceOptions();
+			Timestamp currentDT = new Timestamp(System.currentTimeMillis());
+			serviceOptions.setActive(true);
+			serviceOptions.setCreationDate(currentDT);
+			serviceOptions.setUpdationDate(currentDT);
+			serviceOptions.setName(serviceOptionName);
+			serviceOptions.setService(savedService);
+			serviceOptions.setDescription("");
+			serviceOptions.setServiceOptionContent(serviceOptionContent);
+			serviceOptions.setServiceOptionContentTitle(serviceOptionContentTitle);
+			
+			serviceOptionsRepository.save(serviceOptions);
+			
+			List<ServiceOptions> saveServiceOptions = serviceOptionsService.findByServiceName(savedService.getName().toLowerCase());
+			if (saveServiceOptions != null) {
+				m.addAttribute("saveServiceOptions", saveServiceOptions);
+			}
+			m.addAttribute("message", "Service option added successfully!");
+			m.addAttribute("savedService", savedService);
+			logger.info("addAnotherServiceOption added successfully :"+serviceOptions);
+
+		} catch (Exception e) {
+			m.addAttribute("message", "Failed");
+			e.printStackTrace();
+		}
+		return "admin/editServiceOptions";
+	}
+
+	
+	@GetMapping(value = "/deleteServiceOption/{id}")
+	public String deleteServiceOption(@PathVariable(value = "id") Long id, Model m) {
+		logger.info("deleteServiceOption for id:"+id);
 
 		try {
-			Services service = servicesService.findById(id);
-			if (service != null) {
-				m.addAttribute("service", service);
+			List<ServiceOptions> saveServiceOptions = serviceOptionsService.findByServiceName(serviceOptionsRepository.getById(id).getService().getName().toLowerCase());
+			logger.info("After deleteing: "+saveServiceOptions);
+			if (saveServiceOptions != null) {
+				m.addAttribute("saveServiceOptions", saveServiceOptions);
+			}
+			m.addAttribute("message", "Service option added successfully!");
+			m.addAttribute("savedService", serviceOptionsRepository.getById(id).getService());
+			
+			serviceOptionsRepository.deleteById(id);
+			logger.info("Success deleteServiceOption for id:"+id);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		return "admin/serviceAdd";
+	}
+	
+	@GetMapping(value = "/edit/{id}")
+	public String editPageById(@PathVariable(value = "id") Long id, Model m) {
+		logger.info("Request for edit service id:"+id);
+
+		try {
+			Services savedService = servicesService.findById(id);
+			if (savedService != null) {
+				m.addAttribute("savedService", savedService);
 			}
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
 
-		return "admin/serviceOptions";
+		return "admin/serviceEdit";
+	}
+	
+	@GetMapping(value = "/editServiceOption/{id}")
+	public String editServiceOptionId(@PathVariable(value = "id") Long id, Model m) {
+		logger.info("Redireting to editServiceOptions page");
+		try {
+			Services service = servicesService.findById(id);
+			List<ServiceOptions> serviceOptions = serviceOptionsService.findByServiceName(service.getName().toLowerCase());
+			if (serviceOptions != null) {
+				m.addAttribute("serviceOptions", serviceOptions);
+			}
+			m.addAttribute("savedService", service);
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		return "admin/editServiceOptions";
 	}
 
 	@PostMapping("/submitServiceRequest")
-	public String save(ServiceRequests request, Model m, final RedirectAttributes redirectAttributes) {
+	public String save(HttpServletRequest req, ServiceRequests request, Model m, final RedirectAttributes redirectAttributes) {
 
 		try {
-			if (request.getName() != null && !request.getName().isBlank() && request.getMobile() != null
-					&& !request.getMobile().isBlank() && request.getMobile() != null
-					&& !request.getMobile().isBlank()) {
+			
+			String name = request.getName();
+			String email = request.getEmail();
+			String phone = request.getMobile();
+			
+			
+			Pattern name_pattern = Pattern.compile(regex_name);
+			Matcher name_matcher = name_pattern.matcher(name);
+			isNameValid = name_matcher.matches();
+			
+			Pattern email_pattern = Pattern.compile(regex_email);
+			Matcher email_matcher = email_pattern.matcher(email);
+			isEmailValid = email_matcher.matches();
+
+			Pattern phone_pattern = Pattern.compile(regex_phone);
+			Matcher phone_matcher = phone_pattern.matcher(phone);
+			isPhoneNumberValid = phone_matcher.matches();
+			
+			String recaptchaResponse = req.getParameter("g-recaptcha-response");
+			logger.info("recaptchaResponse:"+recaptchaResponse);
+			isCpatchaValid = captchaService.validate(recaptchaResponse,request.getUserIp());
+			logger.info("isCpatchaValid:"+isCpatchaValid);
+			
+			if(isCpatchaValid && isNameValid && isEmailValid && isPhoneNumberValid)
+				isValid = true;
+			
+			logger.info("isNameValid:"+isNameValid+",isEmailValid:"+isEmailValid+",isPhoneNumberValid:"+isPhoneNumberValid+",isValid:"+isValid);
+			
+			if (isValid && request.getName() != null && !request.getName().isBlank() 
+					&& request.getMobile() != null && !request.getMobile().isBlank() 
+					&& request.getMobile() != null && !request.getMobile().isBlank()
+					&& request.getUserIp() != null && !request.getUserIp().isBlank()) {
 				ServiceRequests savedRequest = serviceRequestsService.save(request);
 				if (savedRequest != null) {
 					redirectAttributes.addFlashAttribute("message", "Saved Successfully!");

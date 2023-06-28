@@ -64,11 +64,13 @@
 		  color: white;
 		  transform: rotateY(180deg);
 		}
-		
-			/* .flipRight:active > .flip-card .flip-card-inner{
-			  transform: rotateY(180deg);
-			  background-color:yellow;
-			} */
+		.image-wrapper.bg-full {
+		    background-size: 105%;
+		}
+		/* .flipRight:active > .flip-card .flip-card-inner{
+		  transform: rotateY(180deg);
+		  background-color:yellow;
+		} */
 			
 	</style>
 
