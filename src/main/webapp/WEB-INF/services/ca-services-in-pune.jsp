@@ -255,7 +255,7 @@
 			            	<h2 class="mb-5 underline-2 blue unserline-custom">Tax Collection/Find a CA Near Me Tax Collecting</h2>
 				            <div class="card">
 				            	<div class="card-body" style="padding: 1rem 1rem;">
-					                <p>With various charges on the resolution book, current and proceeding with charge data have gotten imperative to the viable financial matters of business the board. The appraisal of assessments is firmly connected with monetary records. The <a href="${pageContext.servletContext.contextPath}" target="_blank" class="hover">CA Firms</a> in Pune with his involvement with accounts is in a worthwhile situation for setting up the profits for charge purposes, addressing assesses before the Personal Expense specialists and delivering general guidance on duties to his customers. An extra duty set on him as of late is that his administration will be needed by the assessment division for inspecting convoluted cases, having enormous income potential. The necessity under the Annual Assessment law for mandatory support of records by the predetermined classifications of citizens would likewise make interest on his time and administrations.</p>
+					                <p>With various charges on the resolution book, current and proceeding with charge data have gotten imperative to the viable financial matters of business the board. The appraisal of assessments is firmly connected with monetary records. The <a href="/" target="_blank" class="hover">CA Firms</a> in Pune with his involvement with accounts is in a worthwhile situation for setting up the profits for charge purposes, addressing assesses before the Personal Expense specialists and delivering general guidance on duties to his customers. An extra duty set on him as of late is that his administration will be needed by the assessment division for inspecting convoluted cases, having enormous income potential. The necessity under the Annual Assessment law for mandatory support of records by the predetermined classifications of citizens would likewise make interest on his time and administrations.</p>
 					            </div>
 				              <!--/.card-body -->
 				            </div>
@@ -286,7 +286,7 @@
 				                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!"><i class="uil uil-youtube" target="_blank"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660" target="_blank"><i class="uil uil-youtube"></i></a>  
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->

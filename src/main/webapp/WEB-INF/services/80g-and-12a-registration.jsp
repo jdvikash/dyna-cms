@@ -11,7 +11,7 @@
   <meta name="description" content="LegalPillers is the most Trusted Legal Agency to provide you 12A and 80G Registration Certificate. 12A & 80G Registration Certificate help you as a registered NGO to Receive Tax Relief and eligible of Tax Deduction on donation for your Donors.">
  
   <meta name="author" content="elemis">
-  <title>Start your 80G/12A Certificate Today | 80g and 12a Registration Process Online</title>
+  <title>Start your 80G/12A Certificate Today | 80G and 12A Registration Process Online</title>
   <!--<link rel="shortcut icon" href="/resources/assets/img/favicon.png">
   <link rel="stylesheet" href="/resources/assets/css/plugins.css">
   <link rel="stylesheet" href="/resources/assets/css/style.css">
@@ -131,7 +131,10 @@
 		            <nav class="ps-xl-1" id="sidebar-nav">
 		              <ul class="list-unstyled fs-sm lh-sm text-reset text-capitalize text-left">
 		                <c:forEach var="item" items="${ serviceOptions }" varStatus="status">
-		                	<li class="mb-1"><a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" style="display: block; text-align: left; white-space: normal;">${item.name }</a></li>
+		                	<li class="mb-1">
+		                		<a class="nav-link scroll btn btn-soft-ash rounded p-2" href="#snippet-${status.count}" 
+		                		style="display: block; text-align: left; white-space: normal;">${item.name }</a>
+		                	</li>
 		                	<%-- <li><a class="nav-link scroll" href="#snippet-${status.count}">${item.name }</a></li> --%>
 		                </c:forEach>
 		              </ul>
@@ -464,7 +467,7 @@
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

@@ -72,8 +72,11 @@
                         
                         <div class="card">
                             <div class="card-body">
-                                <h5 class="card-title">Service Requests</h5>
-                                
+                                <h5 class="card-title">Export all Service Requests   
+                                <a style="color:#3e5569;cursor: pointer;" onclick="return downloadExcel();"  title="Export As Excel">
+                                	<i class="fas fa-file-excel" style="color: #15bc8a;"></i>
+                                </a>
+                                </h5>
                                  <% if ( request.getAttribute("message") != null && !request.getAttribute("message").toString().equalsIgnoreCase("")) { %>
 									<div class="alert alert-warning alert-dismissible fade show">
                                     <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>${message} </div> 
@@ -92,6 +95,7 @@
                                         <thead class="thead-light">
                                             <tr>
                                                 <th>#</th>
+                                                <th>Action</th>
                                                 <th>Name</th>
                                                 <th>Email</th>
                                                 <th>Mobile</th>
@@ -110,6 +114,7 @@
                                         <tfoot>
                                             <tr>
                                                 <th>#</th>
+                                                <th>Action</th>
                                                 <th>Name</th>
                                                 <th>Email</th>
                                                 <th>Mobile</th>
@@ -193,22 +198,26 @@
 	    		window.location.replace("/admin/services");
 	        }
 	    });
+	    
 		function showDeleteAlert(id){
-				// swal("hello..."+url);
-				 swal({
-					 title:"Are you sure to disable ?",
-					 text:"You will not be able to recover this data!!",
-					 type:"warning",showCancelButton:!0,confirmButtonColor:"#DD6B55",confirmButtonText:"Yes, disable it !!",closeOnConfirm:!1
-					 },function(){
-					 var url="/user/disable/"+id;
-					 window.location = url;
-					 });
-			 }
-		
-		// var orgId = 0;
-		/* if ($.fn.dataTable.isDataTable('#zero_config')) {
-	       	$('#zero_config').dataTable().fnDestroy();
-	   	}  */
+			Swal.fire({
+				title:"Do you want to delete?",
+				text: "You won't be able to revert this!",
+				icon: 'warning',
+	  		 	showCancelButton:!0,
+	  		 	confirmButtonColor:"#3085d6",
+	  		 	confirmButtonText:"Yes!!",
+	  		}).then((result) => {
+			  	if (result.isConfirmed) {
+			  		$.ajax({url: "/admin/deleteServiceRequest/"+id, 
+			  			success: function(result){
+			  				window.location = "/admin/serviceRequests";
+			  			}
+			  		});
+			  	}
+	  		});
+			$(this).closest('tr').remove();
+		}
 		
 		var timezone;
 			
@@ -218,11 +227,11 @@
 			$('[data-toggle="tooltip"]').tooltip();
 		});
 		
-		function viewDataOnLoad() {
-			/****************************************
-	         *       Basic Table                   *
-	         ****************************************/
-	        $('#zero_config').DataTable({
+	function viewDataOnLoad() {
+		/****************************************
+         *       Basic Table                   *
+         ****************************************/
+	    $('#zero_config').DataTable({
 	        "processing": true,
 	        "serverSide": true,
 	        //"pagingType": "full_numbers",
@@ -244,6 +253,11 @@
 						return meta.row + meta.settings._iDisplayStart + 1;
 					}
 	           	},
+	           	{"data": "action", "sorting" : false,
+	           		"render": function (data, type, full, meta) {
+	           			return '<a style="color:#3e5569" onclick="return showDeleteAlert('+ full.id +');" data-toggle="tooltip" data-placement="top" title="Delete"><i class="fas fa-trash-alt w-30px mt-1"></i></a>';
+	           		}
+	           	},
 	           	{"data": "name"},
 	           	{"data": "email"},
 	           	{"data": "mobile"},
@@ -258,11 +272,7 @@
 	        	{"data": "userIp"},
 	        	{"data": "user"},
 	        	{"data": "entryId"}
-	            /* {"data": "action", "sorting" : false,
-	           		"render": function (data, type, full, meta) {
-	        			return '<a href="/services/edit/'+ full.id +'" data-toggle="tooltip" data-placement="top" title="Edit"><i class="fas fa-pencil-alt w-30px mt-1"></i></a> <a href="#!" onclick="return showAlertDelete();" data-toggle="tooltip" data-placement="top" title="Delete"><i class="fas fa-trash-alt w-30px mt-1"></i></a>';
-	           		}
-	           	}, */
+	            
 	            /*{"data": "alarmDate",
 	           		"render": function (data, type, full, meta) {
 	        			return moment.tz(data, timezone).format("YYYY-MM-DD HH:mm:ss");
@@ -283,10 +293,26 @@
 	  		 	confirmButtonText:"Yes!!",
 	  		 	//closeOnConfirm:!1
 	  		}).then((result) => {
-			  		if (result.isConfirmed) {
+			  	if (result.isConfirmed) {
 	  		 		var url="/admin/logout";
 	  		 		window.location = url;
-			  		}
+			  	}
+	  		});
+		}
+		
+		function downloadExcel() {
+			Swal.fire({
+				title:"Services request",
+				text: "All request will be exported as excel",
+				icon: 'warning',
+	  		 	showCancelButton:!0,
+	  		 	confirmButtonColor:"#3085d6",
+	  		 	confirmButtonText:"Yes!!",
+	  		}).then((result) => {
+			  	if (result.isConfirmed) {
+	  		 		var url="/admin/downloadExcel";
+	  		 		window.location = url;
+			  	}
 	  		});
 		}
     </script>

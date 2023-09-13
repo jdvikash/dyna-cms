@@ -800,7 +800,7 @@
 				                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!" target="_blank"><i class="uil uil-youtube"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660" target="_blank"><i class="uil uil-youtube"></i></a>  
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->
@@ -1230,7 +1230,7 @@
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

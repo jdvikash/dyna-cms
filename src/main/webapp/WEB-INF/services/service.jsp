@@ -67,7 +67,7 @@
     
     <section class="wrapper bg-white wrapper-border">
 	  <div class="container py-14 py-md-16">
-	    <h4 class="text-center mb-8 display-4">Our Trusted Partners</h4>
+	    <h4 class="text-center mb-8 display-4">Choose Your City</h4>
 	    <div class="carousel owl-carousel mb-0" data-margin="30" data-loop="true" data-dots="true" data-autoplay="false" data-nav="true" data-autoplay-timeout="3000" data-responsive='{"0":{"items": "1"}, "768":{"items": "7"}}'>
 	      <div class="item px-5" style="text-align: center;"><a href="#" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" class="w-16"/> Mumbai</a></div>
 	      <div class="item px-5" style="text-align: center;"><a href="#" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" class="w-16"/> Noida</a></div>

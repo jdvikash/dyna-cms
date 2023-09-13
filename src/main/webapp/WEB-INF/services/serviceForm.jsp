@@ -9,7 +9,7 @@
                   					<div class="row gx-4">
                     					<div class="col-md-12">
                       						<div class="form-floating mb-4">
-					                        	<input id="name" type="text" name="name" class="form-control" placeholder="Jane Doe" required>
+					                        	<input id="name" type="text" name="name" class="form-control" placeholder="Jane Doe" required pattern="^[a-zA-Z ]+$">
 						                        <label for="form_name">Your Name *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
 						                        <div class="invalid-feedback"> Please enter valid name. </div>
@@ -19,7 +19,7 @@
 					                    
 					                    <div class="col-md-12">
                       						<div class="form-floating mb-4">
-						                        <input type="tel" id="mobile" name="mobile" class="form-control" placeholder="Mobile Number" required pattern="[0-9]{10}" >
+						                        <input type="tel" id="mobile" name="mobile" class="form-control" placeholder="Mobile Number" required pattern="^(\+91[\-\s]?)?[0]?(91)?[6789]\d{9}$" >
 						                        <label for="form_mobile">Mobile Number *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
 						                        <div class="invalid-feedback" id="mobileError"> Please enter valid mobile number. </div>
@@ -29,7 +29,7 @@
 						                
 						                <div class="col-md-12">
 						                	<div class="form-floating mb-4">
-						                        <input id="form_email" type="email" onchange="makeCaptchaRequired();" name="email" class="form-control" placeholder="jane.doe@example.com" required>
+						                        <input id="form_email" type="email" onchange="makeCaptchaRequired();" name="email" class="form-control" pattern="^([_\-\.0-9a-zA-Z]+)@([_\-\.0-9a-zA-Z]+)\.([a-zA-Z]){2,7}$" placeholder="jane.doe@example.com" required>
 						                        <label for="form_email">Email *</label>
 						                        <div class="valid-feedback"> Looks good! </div>
 						                        <div class="invalid-feedback"> Please provide a valid email address. </div>
@@ -54,9 +54,7 @@
 						               	<div class="col-12">
 						               		<div class="captcha-required" style="display:none;color:#dc3545;" >Please select on captcha. </div>
 						               		<div class="g-recaptcha" data-sitekey="6LeGMnokAAAAAOM4bmA6v5Rm70gX5eJJqzvTSzQW"></div>
-						                	<!-- <input type="submit" class="btn btn-primary rounded-pill btn-send mb-3" value="Submit" /> -->
-						                    <input type="submit" onclick="validateCaptcha();" class="sendBtn btn btn-primary btn-send w-100" value="Submit" />
-						                    <!-- <p class="text-muted"><strong>*</strong> These fields are required.</p> -->
+						                    <input type="submit" onclick="validateCaptcha();" style="margin-top:10pt;border: 0; border-radius: 5pt; width: 94% !important;" class="sendBtn btn btn-primary btn-send w-100" value="Submit" />
 						                </div>
 						                <!-- /column -->
 						                

@@ -208,19 +208,7 @@ Each registration type has the same objectives, however, the law governing each 
       <div class="container pt-8 pt-md-14">
         <!-- <div class="row gx-lg-0 gx-xl-8 gy-10 gy-md-13 gy-lg-0 mb-7 mb-md-10 mb-lg-16 align-items-center"> -->
         <div class="row gx-lg-0 gx-xl-8 gy-10 gy-md-13 gy-lg-0 mb-3 mb-md-5 mb-lg-8 align-items-center">
-          <div class="col-md-5 offset-md-1 col-lg-4 offset-lg-1 position-relative order-lg-2" data-cue="zoomIn">
-          	<div class="card shadow-lg card-border-top border-primary">
-  				<div class="card-body">
-  				
-  					<h2 class="fs-20 text-uppercase text-navy">Get Instant Quote Free</h2>
-  				
-            		<jsp:include page="serviceForm.jsp" />
-                
-               </div>
-			</div>
-			
-          </div>
-          <!--/column -->
+          
           <div class="col-lg-7 mt-lg-n10 text-center text-lg-start" data-cues="slideInDown" data-group="page-title" data-delay="600">
             
             <p class="lead fs-25 lh-sm mb-2 px-md-10 px-lg-0">Serve the peoples good as non profit organization.</p>
@@ -257,6 +245,21 @@ Each registration type has the same objectives, however, the law governing each 
            
           </div>
           <!--/column -->
+          
+          <div class="col-md-5 offset-md-1 col-lg-4 offset-lg-1 position-relative order-lg-2" data-cue="zoomIn">
+          	<div class="card shadow-lg card-border-top border-primary">
+  				<div class="card-body">
+  				
+  					<h2 class="fs-20 text-uppercase text-navy">Get Instant Quote Free</h2>
+  				
+            		<jsp:include page="serviceForm.jsp" />
+                
+               </div>
+			</div>
+			
+          </div>
+          <!--/column -->
+          
         </div>
         <!-- /.row -->
         <!-- /div -->
@@ -723,7 +726,7 @@ Each registration type has the same objectives, however, the law governing each 
 				                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!" target="_blank"><i class="uil uil-youtube"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660" target="_blank"><i class="uil uil-youtube"></i></a>
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->
@@ -1038,7 +1041,7 @@ Each registration type has the same objectives, however, the law governing each 
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

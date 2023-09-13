@@ -241,7 +241,7 @@
 			            <div class="card">
 			              <div class="card-body" style="padding: 1rem 1rem;">
 			                <p>For all the trademark applicants it's important for you to know that if you have various products or services of the same category you can use the same trademark that is a logo, name, or tagline. But if your different service or good which is not a part of the same category you have to appeal for another trademark registration online and can use the same logo or tagline.</p>
-			                <p>A great example of such online trademark registration is <b>Amul - The Taste of India</b>. It has all the dairy products which are selling in the name of Amul the brand. The ice-creams, curd, butter, and milk. So, all these are dairy products that can use the same logo and the tagline. Hence you can take the help of our <a href="/services" class="hover">LegalPillers</a> expert team <a href="/services/ca-online-services/" class="hover">(CA Services Online)</a> for knowing about the multiple trademark registration process. Trademark registration in India is a simplified process when you take help from the legal department and services.</p>
+			                <p>A great example of such online trademark registration is <b>Amul - The Taste of India</b>. It has all the dairy products which are selling in the name of Amul the brand. The ice-creams, curd, butter, and milk. So, all these are dairy products that can use the same logo and the tagline. Hence you can take the help of our <a href="/" class="hover">LegalPillers</a> expert team <a href="/services/ca-online-services/" class="hover">(CA Services Online)</a> for knowing about the multiple trademark registration process. Trademark registration in India is a simplified process when you take help from the legal department and services.</p>
 			              </div>
 			              <!--/.card-body -->
 			            </div>
@@ -1029,7 +1029,7 @@
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->

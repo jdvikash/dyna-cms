@@ -1,7 +1,7 @@
 <section class="wrapper bg-white wrapper-border">
 		  <div class="container py-14 py-md-16">
-		    <h4 class="text-center mb-8 display-4">Our Trusted Partners</h4>
-		    <div class="carousel owl-carousel mb-0" data-margin="30" data-loop="true" data-dots="true" data-autoplay="false" data-nav="true" data-autoplay-timeout="3000" data-responsive='{"0":{"items": "1"}, "768":{"items": "7"}}'>
+		    <h4 class="text-center mb-8 display-4">Choose Your City</h4>
+		    <div style="padding-left: 46pt;padding-right:46pt;" class="carousel owl-carousel mb-1" data-margin="30" data-loop="true" data-dots="true" data-autoplay="false" data-nav="true" data-autoplay-timeout="3000" data-responsive='{"0":{"items": "1"}, "768":{"items": "7"}}'>
 		      <div class="item px-5" style="text-align: center;"><a href="/services/ca-services-in-ahmedabad" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Ahmedabad</a></div>
 		      <div class="item px-5" style="text-align: center;"><a href="/services/ca-services-in-bangalore" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Bangalore</a></div>
 		      <div class="item px-5" style="text-align: center;"><a href="/services/ca-services-in-bhubaneswar" class="hover"><img src="/resources/assets/img/Clients/Mumbai.png" alt="" style="width: 5.5rem !important;"/> Bhubaneswar</a></div>

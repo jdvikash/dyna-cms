@@ -16,7 +16,7 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/online-company-registartion-kolkata" />
+  <link rel="canonical" href="/services/online-company-registration-in-kolkata" />
   
 	<style>
 		.table .thead-dark th {
@@ -462,7 +462,7 @@ Other information as required"
 				                    <a href="https://www.facebook.com/pillers.legal/" target="_blank"><i class="uil uil-facebook-f"></i></a>
 				                    <a href="https://www.linkedin.com/company/legal-pillers/" target="_blank"><i class="uil uil-linkedin"></i></a>
 				                    <a href="https://www.instagram.com/legalpillers/" target="_blank"><i class="uil uil-instagram"></i></a>
-				                    <a href="#!"><i class="uil uil-youtube" target="_blank"></i></a>
+				                    <a href="https://www.youtube.com/@legalpillers660"><i class="uil uil-youtube" target="_blank"></i></a>
 				                  </nav>
 				                  <!-- /.social -->
 				                  <!-- <hr /> -->

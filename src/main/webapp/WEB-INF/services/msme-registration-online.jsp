@@ -16,7 +16,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/msme-registartion" />
+	<link rel="canonical" href="/services/msme-registration-online" />
   
 	<style>
 		.table .thead-dark th {
@@ -1399,7 +1399,7 @@ Restoration of ISO Certificates"
 		    
 		<jsp:include page="../serviceSection4.jsp" />
 		
-		<jsp:include page="serviceSection5.jsp" />
+		
     
   </div>
   <!-- /.content-wrapper -->
