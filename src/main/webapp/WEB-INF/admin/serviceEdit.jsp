@@ -61,6 +61,20 @@
 	                                    
 	                                    <h4 class="card-title">Update meta data of service page</h4>
 	                                    <div class="form-group mt-2 service-input">
+	                                        <label for="fname" class="text-end control-label col-form-label">Service category</label>
+	                                        <input type="text" class="form-control page-title" id="breadcrumb" name="breadcrumb" 
+	                                        value="${savedService.breadcrumb}"/>
+	                                    </div>
+	                                    <div class="form-group mt-2 service-input">
+	                                        <label for="fname" class="text-end control-label col-form-label" title="It will render on breadcrumb path of the page">Active</label>
+	                                        <div>
+											    <select name="active" id="page-active" class="form-control">
+												  <option value="true">Visible in category pages</option>
+												  <option value="false">Hide in category pages</option>
+												</select>
+	                                    	</div>
+	                                    </div>
+	                                    <div class="form-group mt-2 service-input">
 	                                        <label for="fname" class="text-end control-label col-form-label">Page Title</label>
 	                                        <input type="text" class="form-control page-title" id="pageTitle" name="pageTitle" 
 	                                        value="${savedService.pageTitle}"/>
@@ -185,6 +199,12 @@
     			var name = $(".service-name").val();
     			var url = name.replace(/\s+/g, '-').toLowerCase();
     			$(".service-url").val(url);
+    		})
+    		
+    		$("#breadcrumb").keyup(function(){
+    			var name = $("#breadcrumb").val();
+    			var url = name.replace(/^\s+|\s+$|\s+(?=\s)/g, "");
+    			$("#breadcrumb").val(url);
     		})
     	})
     </script>

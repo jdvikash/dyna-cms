@@ -152,7 +152,7 @@ ${service.pageSchema}
 
 <body data-bs-spy="scroll" data-bs-target="#sidebar-nav">
 	<div class="content-wrapper">
-		<jsp:include page="../menubar3.jsp" />
+		<jsp:include page="../menubar-dynamic.jsp" />
 		<section
 			class="wrapper bg-soft-primary image-wrapper bg-image bg-full"
 			data-image-src="/resources/assets/img/Slider_BG.jpg">
@@ -168,7 +168,8 @@ ${service.pageSchema}
 								<ul class="icon-list bullet-primary">
 									<c:forEach var="item" items="${leftItems }">
 										<c:if test="${not empty item }">
-											<li><span><i class="uil uil-arrow-right"></i></span><span>${item}</span></li>
+											<%-- <li><span><i class="uil uil-arrow-right"></i></span><span>${item}</span></li> --%>
+											<li><span>${item}</span></li>
 										</c:if>
 									</c:forEach>
 								</ul>
@@ -177,7 +178,8 @@ ${service.pageSchema}
 								<ul class="icon-list bullet-primary">
 									<c:forEach var="item" items="${rightItems }">
 										<c:if test="${not empty item }">
-											<li><span><i class="uil uil-arrow-right"></i></span><span>${item}</span></li>
+											<%-- <li><span><i class="uil uil-arrow-right"></i></span><span>${item}</span></li> --%>
+											<li><span>${item}</span></li>
 										</c:if>
 									</c:forEach>
 								</ul>
@@ -287,6 +289,8 @@ ${service.pageSchema}
 				</div>
 			</div>
 			</c:if>
+		</div>
+		<div id="services">
 		</div>
 		<!-- STATES -->
 		<div class="container pt-9 pt-md-9">

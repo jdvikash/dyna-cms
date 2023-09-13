@@ -17,7 +17,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/income-tax-return" />
+	<link rel="canonical" href="/services/TDS-return-efiling-portal" />
   
 	<style>
 		.table .thead-dark th {

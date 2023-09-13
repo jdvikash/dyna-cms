@@ -74,8 +74,21 @@
 	                                        <input type="text" class="form-control service-name" id="name" name="name" placeholder="Please enter name" autofocus required/>
 	                                    </div>
 	                                    <div class="form-group mt-2 service-input">
-	                                        <label for="fname" class="text-end control-label col-form-label">URL</label>
+	                                        <label for="fname" class="text-end control-label col-form-label" title="can start with services/,consultation/,business-registrations/,taxation/,gst/,compliances/,licenses/,ipr/">URL </label>
 	                                        <input type="text" class="form-control service-url" id="name" name="url" placeholder="Please enter URL without whitespace" autofocus required>
+	                                    </div>
+	                                    <div class="form-group mt-2 service-input">
+	                                        <label for="fname" class="text-end control-label col-form-label" title="It will render on breadcrumb path of the page">Service category</label>
+	                                        <input type="text" class="form-control" id="name" name="breadcrumb" placeholder="Please enter category of the service">
+	                                    </div>
+	                                    <div class="form-group mt-2 service-input">
+	                                        <label for="fname" class="text-end control-label col-form-label" title="It will render on breadcrumb path of the page">Active</label>
+	                                        <div>
+											    <select name="active" id="page-active" class="form-control">
+												  <option value="true">Visible in category pages</option>
+												  <option value="false">Hide in category pages</option>
+												</select>
+	                                    	</div>
 	                                    </div>
 	                                    <hr>
 	                                    
@@ -178,7 +191,7 @@
 	                        	<h4 class="card-title alert alert-success">Service page created successfully</h4>
 	                        	<table style="margin:15pt">
 	                        		<tr style="border-bottom: 1px solid grey"><td>ID</td><td>Name</td><td>URL</td></tr>
-	                        		<tr><td>${savedService.id} </td><td>${savedService.description}</td><td><a target="_blank" href="${savedService.name}">${savedService.name}</a> </td></tr>
+	                        		<tr><td>${savedService.id} </td><td>${savedService.description}</td><td><a target="_blank" href="/${savedService.name}">${savedService.name}</a> </td></tr>
 	                        	</table>
 	                        	<hr>
 	                        	
@@ -242,6 +255,12 @@
     		$(".service-name").keyup(function(){
     			var name = $(".service-name").val();
     			var url = name.replace(/\s+/g, '-').toLowerCase();
+    			$(".service-url").val(url);
+    		})
+    		
+    		$(".service-url").keyup(function(){
+    			var name = $(".service-url").val();
+    			var url = name.replace(/^\s+|\s+$|\s+(?=\s)/g, "");
     			$(".service-url").val(url);
     		})
     	})

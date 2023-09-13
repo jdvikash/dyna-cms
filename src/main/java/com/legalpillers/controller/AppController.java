@@ -15,11 +15,11 @@ public class AppController {
 	@Autowired
 	private ServicesRepository serviceRepository; 
 
-	@GetMapping("/test")
+	/*@GetMapping("/test")
 	public ResponseEntity<String> test(Model model) {
 		// model.addAttribute("books", bookService.getBooks());
 		return ResponseEntity.ok("index");
-	}
+	}*/
 
 	@GetMapping("/")
 	public String viewIndex(Model model) {

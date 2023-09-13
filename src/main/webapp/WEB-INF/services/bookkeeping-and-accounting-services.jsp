@@ -17,7 +17,7 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/bookkeeping-and-accounting-service" />
+  <link rel="canonical" href="/services/bookkeeping-and-accounting-services" />
   
 	<style>
 		.table .thead-dark th {

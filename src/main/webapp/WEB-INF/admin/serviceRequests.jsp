@@ -72,8 +72,11 @@
                         
                         <div class="card">
                             <div class="card-body">
-                                <h5 class="card-title">Service Requests</h5>
-                                
+                                <h5 class="card-title">Export all Service Requests   
+                                <a style="color:#3e5569;cursor: pointer;" onclick="return downloadExcel();"  title="Export As Excel">
+                                	<i class="fas fa-file-excel" style="color: #15bc8a;"></i>
+                                </a>
+                                </h5>
                                  <% if ( request.getAttribute("message") != null && !request.getAttribute("message").toString().equalsIgnoreCase("")) { %>
 									<div class="alert alert-warning alert-dismissible fade show">
                                     <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>${message} </div> 
@@ -292,6 +295,22 @@
 	  		}).then((result) => {
 			  	if (result.isConfirmed) {
 	  		 		var url="/admin/logout";
+	  		 		window.location = url;
+			  	}
+	  		});
+		}
+		
+		function downloadExcel() {
+			Swal.fire({
+				title:"Services request",
+				text: "All request will be exported as excel",
+				icon: 'warning',
+	  		 	showCancelButton:!0,
+	  		 	confirmButtonColor:"#3085d6",
+	  		 	confirmButtonText:"Yes!!",
+	  		}).then((result) => {
+			  	if (result.isConfirmed) {
+	  		 		var url="/admin/downloadExcel";
 	  		 		window.location = url;
 			  	}
 	  		});

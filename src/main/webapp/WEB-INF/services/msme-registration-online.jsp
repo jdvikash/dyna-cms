@@ -16,7 +16,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/msme-registartion" />
+	<link rel="canonical" href="/services/msme-registration-online" />
   
 	<style>
 		.table .thead-dark th {

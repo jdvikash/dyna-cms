@@ -1165,7 +1165,7 @@ For more details log into our website LegalPillers."
 			                <!--/.card-header -->
 			                <div id="faq-collapse-5" class="accordion-collapse collapse" aria-labelledby="faq-5">
 			                  <div class="card-body">
-			                    <p>Follow the instructions <a href="../docs/forms.html" target="_blank" class="external">here</a> to reach the guide on configuring the contact or newsletter forms in Sandbox. If the forms don't work or if you receive any errors please keep in mind that the contact forms won't work on local environment. Please test them on a working web server.</p>
+			                    <p>Follow the instructions <a href="#" target="_blank" class="external">here</a> to reach the guide on configuring the contact or newsletter forms in Sandbox. If the forms don't work or if you receive any errors please keep in mind that the contact forms won't work on local environment. Please test them on a working web server.</p>
 			                  </div>
 			                  <!--/.card-body -->
 			                </div>

@@ -16,7 +16,7 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/online-company-registartion-hyderabad" />
+  <link rel="canonical" href="/services/online-company-registration-in-hyderabad" />
   
 	<style>
 		.table .thead-dark th {

@@ -38,6 +38,7 @@ import com.legalpillers.model.Services;
 import com.legalpillers.pagination.Page;
 import com.legalpillers.pagination.TableRequest;
 import com.legalpillers.repository.ServiceOptionsRepository;
+import com.legalpillers.repository.ServicesRepository;
 import com.legalpillers.services.ContactUsPageQueryService;
 import com.legalpillers.services.HomePageQueryService;
 import com.legalpillers.services.ServiceOptionsService;
@@ -45,6 +46,7 @@ import com.legalpillers.services.ServiceRequestsService;
 import com.legalpillers.services.ServicesService;
 
 @Controller
+//@RequestMapping({"/services","/consultation","/business-registrations","/taxation","/gst","/compliances","/licenses","/ipr"})
 @RequestMapping("/services")
 public class ServicesController {
 	private final String CMS_SERVICE_URL = "https://www.legalpillers.in/new-lead.php";
@@ -59,6 +61,9 @@ public class ServicesController {
 	
 	@Autowired
 	ContactUsPageQueryService contactUsPageQueryService;
+	
+	@Autowired
+	private ServicesRepository serviceRepository;
 
 	@Autowired
 	private ServicesService servicesService;
@@ -78,17 +83,35 @@ public class ServicesController {
 	public String regex_name = "^[a-zA-Z ]+$";
 	public String regex_email = "^([_\\-\\.0-9a-zA-Z]+)@([_\\-\\.0-9a-zA-Z]+)\\.([a-zA-Z]){2,7}$";
 	public String regex_phone = "^(\\+91[\\-\\s]?)?[0]?(91)?[6789]\\d{9}$";
+		
+	@GetMapping(value = "/all-services")
+	public String allService(Model m) {
+		String responsePage = "";
+		logger.info("Service URL all-services");
+		try {
+			List<Services> listOfServices = serviceRepository.findAll();
+			responsePage = "services/all-services";
+			m.addAttribute("listOfServices", listOfServices);
+		}catch(Exception e){
+			e.printStackTrace();
+		}
+		return responsePage;
+	}
 	
-
 	@GetMapping(value = "/{name}")
-	public String getByServiceName(@PathVariable(value = "name") String name, Model m) {
+	public String getByServiceName(@PathVariable(value = "name") String name, Model m, HttpServletRequest req) {
 
 		String responsePage = "service/service";
 		logger.info("name: "+name);
 		
 		try {
 			Services service = servicesService.findByName(name.toLowerCase());
-			
+			logger.info("service :"+service);
+			if(service == null) {
+				String uri = req.getRequestURI();
+				uri = uri.replaceFirst("/","");
+				service = servicesService.findByName(uri);		
+			}
 			if(service != null && service.getTypeOfPage().equalsIgnoreCase("dynamic")) {
 				logger.info("Page is dynamic");
 				responsePage = "services/dynamic_service_template";
@@ -116,7 +139,10 @@ public class ServicesController {
 				if (serviceOptions != null) {
 					m.addAttribute("serviceOptions", serviceOptions);
 				}
-
+				if (service.getName().equals("itr-filing")) {
+					responsePage = "services/itr-filing";
+				}
+				
 				if (service.getName().equals("ca-online-services")) {
 					responsePage = "services/ca_online_services";
 				}

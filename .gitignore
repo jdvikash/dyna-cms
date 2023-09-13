@@ -20,8 +20,8 @@ dist/
 *.jar
 
 # Maven
-target/
-dist/
+target/*
+dist/*
 
 # JetBrains IDE
 .idea/
@@ -48,3 +48,5 @@ Thumbs.db
 *.mov
 *.wmv
 
+.factorypath
+.settings/org.eclipse.jdt.apt.core.prefs

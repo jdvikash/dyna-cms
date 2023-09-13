@@ -21,6 +21,9 @@ public class Services {
 	@Column(name = "name", unique = true, columnDefinition = "varchar(100) default ''")
 	private String name;
 	
+	@Column(name = "breadcrumb", columnDefinition = "varchar(100) default ''")
+	private String breadcrumb;
+	
 	@Column(name = "type_of_page", columnDefinition = "varchar(10) default ''")
 	private String typeOfPage;
 
@@ -93,6 +96,14 @@ public class Services {
 	@Column(name = "choose_your_state", columnDefinition = "varchar(80) default ''")
 	private String chooseYourStateTitle;
 	
+	public String getBreadcrumb() {
+		return breadcrumb;
+	}
+
+	public void setBreadcrumb(String breadcrumb) {
+		this.breadcrumb = breadcrumb;
+	}
+
 	public String getChooseYourCityTitle() {
 		return chooseYourCityTitle;
 	}

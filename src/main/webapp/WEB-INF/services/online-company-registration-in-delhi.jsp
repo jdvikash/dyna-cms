@@ -16,7 +16,8 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/online-company-registartion-delhi" />
+  
+  <link rel="canonical" href="/services/online-company-registration-in-delhi" />
   
 	<style>
 		.table .thead-dark th {

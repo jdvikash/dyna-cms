@@ -16,7 +16,7 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/online-company-registartion-chhenai" />
+  <link rel="canonical" href="/services/online-company-registration-in-chennai" />
   
 	<style>
 		.table .thead-dark th {

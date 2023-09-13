@@ -16,7 +16,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/roc-compliane-of-llp" />
+	<link rel="canonical" href="/services/roc-compliance-of-llp" />
   
 	<style>
 		.table .thead-dark th {

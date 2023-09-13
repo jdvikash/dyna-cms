@@ -47,7 +47,6 @@ public class ServiceRequestsService {
 
 		for (Iterator iterator = listOfServiceRequests.iterator(); iterator.hasNext();) {
 			ServiceRequests serviceRequests = (ServiceRequests) iterator.next();
-			logger.info(serviceRequests.getEntryId()+" "+serviceRequests.getActive());
 			
 			ServiceRequestData serviceRequestData = new ServiceRequestData();
 			serviceRequestData.setId(i);

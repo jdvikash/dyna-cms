@@ -1,9 +1,10 @@
 <%@ taglib uri = "http://java.sun.com/jsp/jstl/core" prefix = "c" %>
 
 <style>
-.dropdown-menu{
+/* .dropdown-menu{
 	box-shadow: 5px 5px 10px #ddd !important;
-}
+} */
+
 .new{
 	background: #3f78e0;
     padding-left: 10px;
@@ -11,12 +12,31 @@
     color: #fff;
     border-radius: 5px;
 }
+
+@media (max-width: 991.98px){
+	.offcanvas-nav {
+		background: #a0aac0 !important
+	}
+	
+	button.btn-close.btn-close-white.offcanvas-close.offcanvas-nav-close {
+	    display: none;
+	}
+	
+	.dropdown-menu {
+		box-shadow: none;
+	} 
+}
 </style>
+
 <!-- <meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" /> -->
+
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript>
+	<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCMX8RW" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+
 <header class="wrapper mb-1">
 	<nav class="navbar navbar-expand-lg center-nav transparent navbar-light caret-none">
     	<div class="container flex-lg-row flex-nowrap align-items-center mb-1 mt-1">
@@ -27,7 +47,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           	</div>
           	<div class="navbar-collapse offcanvas-nav">
             	<div class="offcanvas-header d-lg-none d-xl-none">
-              		<a href="./index.html"><img src="/resources/assets/img/logo-1.png" srcset="./assets/img/logo-light@2x.png 2x" alt="" /></a>
+              		<a href="https://www.legalpillers.com"><img src="/resources/assets/img/logo-1.png" srcset="/resources/assets/img/logo-1.png 1.3x" alt="" /></a>
               		<button type="button" class="btn-close btn-close-white offcanvas-close offcanvas-nav-close" aria-label="Close"></button>
             	</div>
             	
@@ -240,7 +260,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 					</li>
 					<c:if test="${service.name != 'Contact Us' && service.name != 'About Us' }">
 						<li itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
-							<a itemtype="https://schema.org/Item" itemprop="item" href="https://www.legalpillers.com">
+							<a itemtype="https://schema.org/Item" itemprop="item" href="https://www.legalpillers.com/services/all-services">
 								<span itemprop="name" style="color:#008ac1;font-weight:600;" class="br1">Services</span>
 								<span style="padding-right: 5px;color:#ccc;font-weight:600;">/</span>
 							</a>

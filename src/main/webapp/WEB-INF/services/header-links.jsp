@@ -7,13 +7,8 @@
 <script defer src="/resources/assets/fontawesome-free-5.15.4-web/js/all.js"></script>
 <script src="https://www.google.com/recaptcha/api.js"></script>
 
-
-<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
-
-
 <!-- Google Search Console -->
-<meta name="google-site-verification"
-	content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
+<meta name="google-site-verification" content="nFZWRMuuG9Nnj2rbnlr6f--omaOcGDXBc-Tw8KCx7YA" />
 
 <script>
 	(function(w, d, s, l, i) {

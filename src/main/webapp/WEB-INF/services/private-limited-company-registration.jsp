@@ -16,7 +16,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/private-limited-company-registartion-" />
+	<link rel="canonical" href="/services/private-limited-company-registration" />
   
 	<style>
 		.table .thead-dark th {

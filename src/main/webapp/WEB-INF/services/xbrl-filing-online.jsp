@@ -16,7 +16,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/xbrl-filling-registration" />
+	<link rel="canonical" href="/services/xbrl-filing-online" />
   
 	<style>
 		.table .thead-dark th {

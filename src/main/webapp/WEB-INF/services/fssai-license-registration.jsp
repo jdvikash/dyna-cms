@@ -22,7 +22,7 @@
   
 	<link rel="stylesheet" href="/resources/assets/css/custom.css">
 	
-	<link rel="canonical" href="/services/fssai-registartion" />
+	<link rel="canonical" href="/services/fssai-license-registration" />
   
 	<style>
 		.table .thead-dark th {

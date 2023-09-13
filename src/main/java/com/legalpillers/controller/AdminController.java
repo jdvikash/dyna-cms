@@ -1,5 +1,9 @@
 package com.legalpillers.controller;
 
+import java.io.IOException;
+import java.text.DateFormat;
+import java.text.SimpleDateFormat;
+import java.util.Date;
 import java.util.List;
 
 import javax.servlet.http.HttpServletRequest;
@@ -8,6 +12,7 @@ import javax.servlet.http.HttpServletResponse;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.MediaType;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -18,6 +23,8 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import com.legalpillers.model.Admin;
 import com.legalpillers.model.ServiceOptions;
+import com.legalpillers.model.ServiceRequestData;
+import com.legalpillers.model.ServiceRequests;
 import com.legalpillers.model.Services;
 import com.legalpillers.repository.ServiceRequestsRepository;
 import com.legalpillers.repository.ServicesRepository;
@@ -40,7 +47,7 @@ public class AdminController {
 
 	@Autowired
 	private ServiceOptionsService serviceOptionsService;
-
+	
 	@Autowired
 	private AdminService adminService;
 
@@ -54,6 +61,21 @@ public class AdminController {
 		// model.addAttribute("books", bookService.getBooks());
 		return "admin/services";
 	}
+	
+	@GetMapping("/downloadExcel")
+	public void downloadExcel(HttpServletResponse response) throws IOException {
+
+        DateFormat dateFormat = new SimpleDateFormat("YYYY-MM-DD:HH:MM:SS");
+        String fileType = "attachment; filename=all service_request " + dateFormat.format(new Date()) + ".xlsx";
+        response.setHeader("Content-Disposition", fileType);
+        response.setContentType(MediaType.APPLICATION_OCTET_STREAM.getType());
+
+        logger.info("Request for all the service request records to download as excel ");
+		List<ServiceRequests> records = serviceRequestsRepository.findAll();
+		logger.info("record sharing records with size:"+records.size());
+		
+        ExcelGeneratorUtility.serviceRequestReport(response, records);
+    }
 
 	@GetMapping(value = "/{name}")
 	public String getById(@PathVariable(value = "name") String name, Model m) {
@@ -130,6 +152,13 @@ public class AdminController {
 		return "admin/contactUsMessages";
 	}
 	
+	@GetMapping("/document-media")
+	public String documentAndMedia(Model m) {
+		m.addAttribute("message", "");
+		m.addAttribute("errorMessage", "");
+		return "admin/document-media";
+	}
+	
 	@GetMapping("/addservices")
 	public String addNewServices(Model model) {
 		return "admin/serviceAdd";
@@ -157,3 +186,4 @@ public class AdminController {
 	}
 	
 }
+

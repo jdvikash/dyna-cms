@@ -16,7 +16,7 @@
   
   <link rel="stylesheet" href="/resources/assets/css/custom.css">
   
-  <link rel="canonical" href="/services/online-company-registartion-kolkata" />
+  <link rel="canonical" href="/services/online-company-registration-in-kolkata" />
   
 	<style>
 		.table .thead-dark th {

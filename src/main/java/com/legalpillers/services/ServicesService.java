@@ -79,10 +79,11 @@ public class ServicesService {
 	public Services save(ServiceOptions req,HttpServletRequest request) {
 		String name = request.getParameter("name");
 		String url = request.getParameter("url");
+		String breadcrumb = request.getParameter("breadcrumb");
 		String pageTitle = request.getParameter("pageTitle");
 		String pageDescription = request.getParameter("pageDescription");
 		String pageSchema = request.getParameter("pageSchema");
-		
+		String active = request.getParameter("active");
 		String leadHeading = request.getParameter("leadHeading");
 		String boldHeading = request.getParameter("boldHeading");
 		String subHeading = request.getParameter("subHeading");
@@ -105,10 +106,11 @@ public class ServicesService {
 			Services service = new Services();
 			service.setActive(true);
 			Timestamp currentDT = new Timestamp(System.currentTimeMillis());
-			
+						
 			service.setCreationDate(currentDT);
 			service.setDescription(name);
 			service.setName(url);
+			service.setBreadcrumb(breadcrumb);
 			service.setUpdationDate(currentDT);
 			service.setTypeOfPage("dynamic");
 			service.setPageTitle(pageTitle);
@@ -131,6 +133,11 @@ public class ServicesService {
 			service.setPolServiceMore(polServiceMore);
 			service.setBlogs(blogs);
 			service.setBlogsMore(blogsMore);
+			if(active.equalsIgnoreCase("true")) {
+				service.setActive(true);
+			}else {
+				service.setActive(false);
+			}
 			
 			return serviceRepository.save(service);
 
@@ -150,10 +157,11 @@ public class ServicesService {
 		
 		String serviceName = request.getParameter("serviceName");
 		Services service = serviceRepository.findByName(serviceName);
-		
+		String active = request.getParameter("active");
 		String pageTitle = request.getParameter("pageTitle");
 		String pageDescription = request.getParameter("pageDescription");
 		String pageSchema = request.getParameter("pageSchema");
+		String breadcrumb = request.getParameter("breadcrumb");
 		
 		String leadHeading = request.getParameter("leadHeading");
 		String boldHeading = request.getParameter("boldHeading");
@@ -181,6 +189,7 @@ public class ServicesService {
 			service.setPageTitle(pageTitle);
 			service.setPageDescription(pageDescription);
 			service.setPageSchema(pageSchema);
+			service.setBreadcrumb(breadcrumb);
 			service.setLeadHeading(leadHeading);
 			service.setBoldHeading(boldHeading);
 			service.setSubHeading(subHeading);
@@ -198,6 +207,11 @@ public class ServicesService {
 			service.setPolServiceMore(polServiceMore);
 			service.setBlogs(blogs);
 			service.setBlogsMore(blogsMore);
+			if(active.equalsIgnoreCase("true")) {
+				service.setActive(true);
+			}else {
+				service.setActive(false);
+			}
 			
 			return serviceRepository.save(service);
 

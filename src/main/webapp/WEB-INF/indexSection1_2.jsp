@@ -47,7 +47,6 @@
 				            	<div class="flip-card">
 				            		<div class="flip-card-inner">
 				            			<div class="flip-card-front">
-            			
 							            	<div class="card">
 							                	<div class="card-body">
 							                  		<div class="icon btn btn-circle btn-lg btn-primary disabled mb-3"> <i class="uil uil-phone-volume"></i> </div>

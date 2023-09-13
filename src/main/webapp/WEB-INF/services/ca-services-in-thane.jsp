@@ -306,7 +306,7 @@
 					                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Litigation related matters</span></li>
 					                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Merger and Amalgamation</span></li>
 					                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span>Stock exchange listing and delisting</span></li>
-					                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span><a href="/services/" target="_blank" class="hover">Other services.</a></span></li>
+					                  <li class="mt-3"><span><i class="uil uil-check"></i></span><span><a href="/services/all-services" target="_blank" class="hover">Other services.</a></span></li>
 					                </ul>
 					                
 					                <p>For any kind of assistance related to these services, do not hesitate to connect our professionals. We do have better offers for startups so that they can get a better growth amongst established competitors.</p>

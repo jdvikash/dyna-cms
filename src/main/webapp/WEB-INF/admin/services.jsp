@@ -238,13 +238,18 @@
 	           	/* {"data": "name"}, */
 	           	{"data": "name", "sorting" : false,
 	           		"render": function (data, type, full, meta) {
-	           			return '<a target="_blank" href="/services/'+ full.name+'">'+full.name+'</a>';
+	           			
+	           			if (full.typeOfPage.indexOf("dynamic")==0) {
+		        			return '<a target="_blank" href="/'+ full.name+'">'+full.name+'</a>';
+	           			}else{
+	           				return '<a target="_blank" href="/services/'+ full.name+'">'+full.name+'</a>';
+	           			}
 	           		}
 	           	},
 	           	{"data": "creationDate",
 	           		"render": function (data, type, full, meta) {
 	        			return moment.tz(data, timezone).format("YYYY-MM-DD HH:mm:ss");
-	           		}
+	           		} 
 	           	},
 	        	{"data": "active"},
 	        	{"data": "typeOfPage"},
